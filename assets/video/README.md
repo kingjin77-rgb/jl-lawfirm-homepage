@@ -36,3 +36,18 @@
 외부에서 받은 영상은 **상업적 이용이 허용된 것인지 확인한 뒤** 올립니다.
 사람이 식별되는 장면은 초상권 동의가 필요합니다.
 직접 촬영본이나 생성물을 쓰는 것이 가장 안전합니다.
+
+## 시안 v3 전용 영상 (2026-11-30)
+
+`v3/index.html` 히어로만 쓰는 영상이다. 위 세 편(공개 사이트용)은 그대로 둔다.
+모두 Pexels 무료 영상(Pexels License — 상업적 이용 가능, 출처 표기 의무 없음)을
+15~16초로 자르고 1920×1080 · H.264 · 30fps · 소리 없음으로 다시 인코딩했다.
+포스터(`.jpg`)는 각 영상 4초 지점 프레임이다. v3 휴대폰 화면은 `v3-hero-city.jpg` 만 쓴다.
+
+| 파일 | 장면 | 원본 페이지 | 작가 | 용량 |
+|---|---|---|---|---|
+| `v3-hero-city.mp4` | 한강과 서울 야경, 차량 불빛 타임랩스 | https://www.pexels.com/video/vibrant-night-cityscape-with-traffic-timelapse-38035115/ | Jueon Kim (김주언) | 5.1MB |
+| `v3-hero-court.mp4` | 기둥이 늘어선 신고전 양식 건물을 올려다보며 천천히 도는 장면 (어둡고 채도 낮게 보정) | https://www.pexels.com/video/the-front-of-a-large-building-with-columns-28122932/ | HTJ Media Advertising | 3.7MB |
+| `v3-hero-sign.mp4` | 정장 차림 손이 서류에 펜으로 쓰는 장면 (얼굴 없음) | https://www.pexels.com/video/lawyer-writing-on-a-document-6101321/ | Katrin Bolovtsova | 1.4MB |
+
+라이선스: Pexels License (https://www.pexels.com/license/)

@@ -14,6 +14,12 @@
   /* ---------- 헤더: 모든 페이지에서 흰 바탕 (v148) ----------
      메인도 영상 위에 투명하게 띄우지 않는다. 영상은 헤더 아래에서 시작한다 */
   if (header && !header.classList.contains('is-sub')) header.classList.add('is-solid');
+  /* v149 — 메인은 영상 위에서 헤더가 투명하고, 내려가면 검정 바탕이 깔린다 */
+  if (header && document.body.classList.contains('home')) {
+    var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 40); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
 
   /* ---------- 모바일 내비 ---------- */
   if (toggle) {

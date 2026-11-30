@@ -41,8 +41,8 @@
       tag.textContent = label;
       tag.style.cssText =
         'position:absolute;left:12px;top:12px;z-index:3;padding:7px 12px;' +
-        'background:#0d2162;color:#fff;font-size:13px;font-weight:600;white-space:nowrap;' +
-        'box-shadow:0 6px 18px rgba(8,21,65,.28);pointer-events:none';
+        'background:#0b0b0c;color:#fff;font-size:14px;font-weight:600;white-space:nowrap;' +
+        'box-shadow:0 6px 18px rgba(11,11,12,.28);pointer-events:none';
       el.appendChild(tag);
     }
     var link = el.dataset.link;
@@ -54,7 +54,7 @@
       a.textContent = '카카오맵 길찾기 ↗';
       a.style.cssText =
         'position:absolute;right:12px;bottom:12px;z-index:3;padding:8px 14px;' +
-        'background:rgba(255,255,255,.94);color:#0d2162;font-size:13px;font-weight:600;' +
+        'background:rgba(255,255,255,.94);color:#0b0b0c;font-size:14px;font-weight:600;' +
         'box-shadow:0 4px 14px rgba(0,0,0,.16)';
       el.appendChild(a);
     }
@@ -99,9 +99,9 @@
           position: pos,
           yAnchor: 2.2,
           content:
-            '<div style="padding:7px 12px;background:#0d2162;color:#fff;font-size:13px;' +
+            '<div style="padding:7px 12px;background:#0b0b0c;color:#fff;font-size:14px;' +
             'font-weight:600;white-space:nowrap;border-radius:2px;' +
-            'box-shadow:0 6px 18px rgba(8,21,65,.28)">' + label + '</div>'
+            'box-shadow:0 6px 18px rgba(11,11,12,.28)">' + label + '</div>'
         });
       }
 
@@ -114,7 +114,7 @@
         a.textContent = '길찾기 ↗';
         a.style.cssText =
           'position:absolute;left:12px;bottom:12px;z-index:3;padding:8px 14px;' +
-          'background:rgba(255,255,255,.94);color:#0d2162;font-size:13px;font-weight:600;' +
+          'background:rgba(255,255,255,.94);color:#0b0b0c;font-size:14px;font-weight:600;' +
           'box-shadow:0 4px 14px rgba(0,0,0,.16)';
         el.style.position = 'relative';
         el.appendChild(a);
