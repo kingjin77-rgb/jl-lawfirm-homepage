@@ -3650,3 +3650,26 @@ body.has-rchat .quick { bottom: auto; }
   .home .pa__card, .home .redev__card, .home .appr .whycard, .home .ofcard, .home .regcta { border-radius: 22px; }
   .home .hero__acts .btn, .home .acts .btn { min-height: 56px; }
 }
+
+/* v151 히어로 — 영상이 주인공. 글은 왼쪽 아래로 작게, 덮개는 아래쪽만 */
+.home .hero { align-items: flex-end; }
+.home .hero__media::after {
+  background:
+    linear-gradient(180deg, rgba(10, 23, 51, .38) 0%, rgba(10, 23, 51, 0) 18%),
+    radial-gradient(ellipse 62% 55% at 0% 100%, rgba(10, 23, 51, .55), rgba(10, 23, 51, 0) 75%),
+    linear-gradient(0deg, rgba(10, 23, 51, .78) 0%, rgba(10, 23, 51, .35) 32%, rgba(10, 23, 51, 0) 58%);
+}
+.home .hero__in { padding-top: 0; padding-bottom: 132px; }
+.home .hero__in .kicker, .home .hero__in .rule { display: none; }
+.home .hero__title { font-size: clamp(30px, 3.6vw, 54px); line-height: 1.28; max-width: none; text-shadow: 0 2px 20px rgba(0, 0, 0, .35); }
+.home .hero__lead { margin-top: 18px; max-width: none; font-size: 17px; font-weight: 500; color: #fff; text-shadow: 0 1px 12px rgba(0, 0, 0, .5); }
+.home .hero__lead .s { display: block; }
+.home .hero__acts { margin-top: 28px; }
+.home .hero__acts .btn { min-height: 52px; padding: 0 24px; font-size: 16px; }
+@media (max-width: 760px) {
+  .home .hero__in { padding-bottom: 96px; }
+  .home .hero__title { font-size: clamp(26px, 7.4vw, 34px); }
+  .home .hero__lead .s + .s { display: none; }
+  .home .hero__acts { flex-wrap: nowrap; gap: 10px; }
+  .home .hero__acts .btn { width: auto; flex: 1; min-height: 50px; padding: 0 14px; font-size: 15px; }
+}
