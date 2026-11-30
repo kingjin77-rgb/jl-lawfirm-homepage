@@ -17,6 +17,7 @@ import time
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
+from html import unescape
 
 BASE = "https://www.law.go.kr/DRF"
 KST = timezone(timedelta(hours=9))
@@ -254,7 +255,8 @@ def verify(it, tries=3):
         if "오류" in title:
             why = "오류페이지"
         elif it["type"] == "law":
-            if title.split("|")[0].strip() != it["title"]:
+            # 법제처가 2026-11 제목을 "법령명 > 법령 > 본문 | 국가법령정보센터" 로 바꿨다
+            if unescape(title).split("|")[0].split(">")[0].strip() != it["title"]:
                 why = "제목 불일치(%s)" % title[:30]
         else:
             if it["meta"]["caseNo"] not in html:
