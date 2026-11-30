@@ -3673,3 +3673,56 @@ body.has-rchat .quick { bottom: auto; }
   .home .hero__acts { flex-wrap: nowrap; gap: 10px; }
   .home .hero__acts .btn { width: auto; flex: 1; min-height: 50px; padding: 0 14px; font-size: 15px; }
 }
+
+/* 변호사 개인 홈페이지 모드 (solo.js) — ?solo 링크로 열면 같은 페이지가 개인 홈페이지로 바뀐다 */
+.solo-hero, .solo-gnb, .solo-brand { display: none; }
+.is-solo .solo-hero { display: block; }
+.is-solo .solo-gnb { display: flex; }
+.is-solo .solo-brand { display: inline-block; }
+.is-solo :is(.subhero, .gnb:not(.solo-gnb), .btn-track, #members) { display: none; }
+.is-solo main > section:has(> .container > .lwp-profile) { display: none; }
+.solo-brand { margin-left: 12px; padding-left: 12px; border-left: 1px solid var(--line, #d9dee7); font: 800 17px/1 var(--ff); color: var(--ink-0, #0a1733); letter-spacing: -.02em; vertical-align: middle; white-space: nowrap; }
+.logo { display: inline-flex; align-items: center; }
+.solo-hero { position: relative; overflow: hidden; background: linear-gradient(120deg, #0a1733 0%, #12234a 55%, #1d3f94 100%); color: #fff; padding: 150px 0 96px; }
+.solo-hero::before { content: ""; position: absolute; right: -10%; top: -30%; width: 70%; height: 160%; background: radial-gradient(closest-side, rgba(169, 188, 232, .22), rgba(169, 188, 232, 0)); pointer-events: none; }
+.solo-hero__in { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
+.solo-hero__kicker { font: 700 14px/1 var(--ff); letter-spacing: .22em; color: #a9bce8; }
+.solo-hero__name { margin-top: 20px; font: 800 clamp(44px, 5.6vw, 80px)/1.1 var(--ff); letter-spacing: -.04em; view-transition-name: lw-name; }
+.solo-hero__en { margin-top: 12px; font: 700 16px/1 var(--ff); letter-spacing: .24em; color: rgba(255, 255, 255, .6); }
+.solo-hero__role { margin-top: 28px; display: inline-block; padding: 9px 16px; border-radius: 999px; background: rgba(255, 255, 255, .1); border: 1px solid rgba(255, 255, 255, .18); font-size: 15px; font-weight: 600; }
+.solo-hero__tag { margin-top: 26px; max-width: 34em; font-size: 18px; line-height: 1.8; color: rgba(255, 255, 255, .88); }
+.solo-hero__tag .s { display: block; }
+.solo-hero__acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+.solo-hero__acts .btn { min-height: 56px; padding: 0 26px; border-radius: 14px; font-size: 16px; font-weight: 700; }
+.solo-hero__acts .btn--fill { background: #fff; color: #0a1733; border-color: #fff; }
+.solo-hero__acts .btn:not(.btn--fill) { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, .45); }
+.solo-hero__photo { position: relative; border-radius: 28px; overflow: hidden; aspect-ratio: 3 / 4; box-shadow: 0 40px 80px rgba(0, 0, 0, .35); view-transition-name: lw-photo; }
+.solo-hero__photo img { width: 100%; height: 100%; object-fit: cover; animation: solo-kb 18s ease-in-out infinite alternate; }
+@keyframes solo-kb { from { transform: scale(1); } to { transform: scale(1.07) translateY(-1.5%); } }
+.is-solo .solo-hero__txt > * { animation: home-rise .6s var(--ease, ease) both; }
+.is-solo .solo-hero__txt > :nth-child(2) { animation-delay: .08s; }
+.is-solo .solo-hero__txt > :nth-child(3) { animation-delay: .14s; }
+.is-solo .solo-hero__txt > :nth-child(4) { animation-delay: .2s; }
+.is-solo .solo-hero__txt > :nth-child(5) { animation-delay: .26s; }
+.is-solo .solo-hero__txt > :nth-child(6) { animation-delay: .32s; }
+.lwp-profile__photo { view-transition-name: lw-photo; }
+.lwp-profile__name { view-transition-name: lw-name; }
+.is-solo .lwp-profile__photo, .is-solo .lwp-profile__name { view-transition-name: none; }
+::view-transition-group(*) { animation-duration: .6s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+.solo-switch { position: fixed; left: 20px; bottom: 20px; z-index: 60; min-height: 48px; padding: 0 20px; border: 0; border-radius: 999px; background: #0a1733; color: #fff; font: 700 14px/1 var(--ff); box-shadow: 0 10px 30px rgba(10, 23, 51, .3); cursor: pointer; transition: transform .2s; }
+.solo-switch:hover { background: #1d3f94; }
+.solo-switch:active { transform: scale(.97); }
+@media (max-width: 760px) {
+  .solo-hero { padding: 104px 0 64px; }
+  .solo-hero__in { grid-template-columns: 1fr; gap: 32px; }
+  .solo-hero__photo { order: -1; width: 62%; max-width: 260px; border-radius: 22px; }
+  .solo-hero__tag { font-size: 16px; }
+  .solo-hero__acts .btn { flex: 1; justify-content: center; }
+  .solo-brand { font-size: 15px; margin-left: 8px; padding-left: 8px; }
+  .solo-switch { left: 12px; right: auto; bottom: 88px; min-height: 42px; font-size: 13px; padding: 0 16px; }
+}
+.solo-hero h1.solo-hero__name { color: #fff; }
+.solo-hero__photo { width: 100%; max-width: 400px; justify-self: end; }
+@media (max-width: 760px) { .solo-hero__photo { justify-self: start; } }
+@media (max-width: 760px) { .solo-hero__photo { width: 56%; max-width: 220px; } }
+.nav-open .solo-brand { color: #fff; border-color: rgba(255, 255, 255, .3); }
