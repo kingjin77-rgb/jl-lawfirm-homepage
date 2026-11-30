@@ -118,11 +118,24 @@
       if (counter) counter.textContent = ready.length ? at + 1 : 1;
     }
 
+    var bar = document.querySelector('[data-hero-progress]');
+    var ctrl = document.querySelector('[data-hero-ctrl]');
+    // 진행 선 — 영상이 바뀔 때마다 처음부터 다시 그린다 (9초 = 순환 간격)
+    function runBar() {
+      if (!bar) return;
+      bar.classList.remove('is-run'); void bar.offsetWidth; bar.classList.add('is-run');
+    }
     function step() {
       if (heroPaused || ready.length < 2) return;
+      go(at + 1);
+    }
+    // n 번째 영상으로 넘긴다 — 이전 · 다음 단추와 자동 순환이 함께 쓴다
+    function go(n) {
+      if (ready.length < 2) return;
       var prev = ready[at];
-      at = (at + 1) % ready.length;
+      at = (n + ready.length) % ready.length;
       var v = ready[at];
+      if (v === prev) return;
       // 다음 영상을 먼저 위로 올려 덮은 뒤 이전 것을 내린다.
       // 동시에 바꾸면 둘 다 반투명해지는 순간이 생겨 화면이 한 번 어두워진다.
       v.currentTime = 0;
@@ -131,7 +144,9 @@
       var p = v.play();
       if (p && p.catch) p.catch(function () {});
       label();
+      runBar();
       setTimeout(function () {
+        if (prev === ready[at]) return;   // 빠르게 눌러 되돌아온 경우 지우지 않는다
         prev.classList.remove('is-ready');
         prev.style.zIndex = '';
         prev.pause();          // 안 보이는 영상까지 돌리면 노트북 배터리만 먹는다
@@ -150,6 +165,7 @@
         v.classList.add('is-ready');
         if (slideTimer) { clearInterval(slideTimer); slideTimer = null; }
         if (pauseBtn) pauseBtn.hidden = false;
+        if (ctrl) ctrl.hidden = false;
         var p = v.play();
         if (p && p.catch) p.catch(function () { v.classList.remove('is-ready'); if (pauseBtn) pauseBtn.hidden = true; });
       } else {
@@ -157,8 +173,22 @@
       }
       label();
       // 두 개 이상 모이면 그때부터 돌린다
-      if (ready.length === 2 && !turn) turn = setInterval(step, 9000);
+      if (ready.length === 2 && !turn) {
+        turn = setInterval(step, 9000);
+        if (prevBtn) prevBtn.hidden = false;
+        if (nextBtn) nextBtn.hidden = false;
+        runBar();
+      }
     }
+    // 손으로 넘기면 순환 시계와 진행 선을 그 자리에서 다시 시작한다
+    function manual(d) {
+      go(at + d);
+      if (turn) { clearInterval(turn); turn = setInterval(step, 9000); }
+    }
+    var prevBtn = document.querySelector('[data-hero-prev]');
+    var nextBtn = document.querySelector('[data-hero-next]');
+    if (prevBtn) prevBtn.addEventListener('click', function () { manual(-1); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { manual(1); });
 
     /* 첫 영상(도시)부터 받고, 그것이 재생 준비되면 나머지를 받는다.
        한꺼번에 받으면 용량이 작은 영상이 먼저 떠서 순서가 뒤바뀐다. */
@@ -189,6 +219,7 @@
       var v = ready[at];
       if (v) { if (heroPaused) v.pause(); else { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
       pauseBtn.setAttribute('aria-pressed', String(heroPaused));
+      if (bar) bar.classList.toggle('is-paused', heroPaused);
       pauseBtn.querySelector('span').textContent = heroPaused ? '배경 영상 재생' : '배경 영상 멈춤';
       pauseBtn.querySelector('path').setAttribute('d', heroPaused ? 'M4 2.5l8 4.5-8 4.5z' : 'M4 2.5v9M10 2.5v9');
     });
