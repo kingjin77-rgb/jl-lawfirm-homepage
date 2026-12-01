@@ -3726,3 +3726,4 @@ body.has-rchat .quick { bottom: auto; }
 @media (max-width: 760px) { .solo-hero__photo { justify-self: start; } }
 @media (max-width: 760px) { .solo-hero__photo { width: 56%; max-width: 220px; } }
 .nav-open .solo-brand { color: #fff; border-color: rgba(255, 255, 255, .3); }
+.home .band--ivory + .band--ivory { border-top: 1px solid #e1e6ee; }
