@@ -5,7 +5,7 @@
    그래서 정해진 문답으로 물어보고 해당 도구까지 데려다주는 역할만 한다.
 
    상담은 받지 않는다. 문의 남기기 폼도 없다.
-   상담은 전화(대표번호)와 카카오톡으로만 받는다 — 창구를 늘리지 않는다.
+   상담은 전화로만 받는다 — 창구를 늘리지 않는다.
    서버가 없고, 아무것도 입력받지 않는다.
 */
 (function () {
@@ -15,7 +15,6 @@
 
   var TEL = '1899-4252';
   var TEL_HREF = 'tel:18994252';
-  var KAKAO = 'https://pf.kakao.com/_xlDxdhs/chat';   // 카카오톡 채널 상담 — 누르면 바로 대화창
   /* 대화 시나리오.
      go: 이동할 섹션 / say: 답변 문단 / next: 이어지는 선택지 */
   var NODES = {
@@ -120,7 +119,6 @@
       '<div class="rchat__opts"></div>' +
       '<div class="rchat__note">' +
         '<a href="' + TEL_HREF + '">전화 상담<b>' + TEL + '</b></a>' +
-        '<a class="is-kakao" href="' + KAKAO + '" target="_blank" rel="noopener">카카오톡 상담</a>' +
       '</div>' +
     '</section>';
   document.body.appendChild(root);

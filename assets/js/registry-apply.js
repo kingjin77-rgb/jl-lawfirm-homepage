@@ -324,7 +324,7 @@
   $('[data-apply-copy]').addEventListener('click', function () {
     var text = body() + '\n\n받는 곳: ' + TO;
     function done(ok) {
-      say(ok ? '복사했습니다. ' + TO + ' 또는 카카오톡 채널로 붙여넣어 주세요.'
+      say(ok ? '복사했습니다. ' + TO + ' 로 보내 주세요.'
              : '복사하지 못했습니다. 내용을 직접 복사해 주세요.');
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {

@@ -5,7 +5,7 @@
    - 모바일(1024px 이하)에서는 마우스 펼침을 쓰지 않는다.
      상위 메뉴 옆 ▾ 단추를 누르면 그 메뉴의 하위 항목만 아래로 펼쳐진다(아코디언).
      상위 메뉴 글자를 누르면 종전대로 그 페이지로 간다.
-     메뉴 맨 아래에 카카오톡 상담 · 전화 상담 단추를 붙인다.
+     메뉴 맨 아래에 전화 상담 단추를 붙인다.
 */
 (function () {
   'use strict';
@@ -226,14 +226,13 @@
   gnb.classList.add('gnb--drop');
 
   /* 모바일 메뉴 맨 아래 상담 단추 — 데스크톱에서는 CSS 로 감춘다.
-     카카오톡 상담은 등기 문의용이라 단체등기 계열 페이지에서만 둔다 (2026-09-23 지시). */
+     카카오톡 채널(케이탑 소유)은 2026-12-01 제거. 단체등기 계열 페이지는 등기센터 번호. */
   var here = (location.pathname.split('/').pop() || 'index.html');
   var regPage = /^(registry|registry-detail|dongtan)\.html$/.test(here);
   var cta = document.createElement('div');
-  cta.className = 'gnb__cta' + (regPage ? '' : ' is-single');
+  cta.className = 'gnb__cta is-single';
   cta.innerHTML = regPage
-    ? '<a class="gnb__cta-kakao" href="https://pf.kakao.com/_xlDxdhs/chat" target="_blank" rel="noopener">카카오톡 상담</a>' +
-      '<a class="gnb__cta-tel" href="tel:18994252">등기센터 1899-4252</a>'
+    ? '<a class="gnb__cta-tel" href="tel:18994252">등기센터 1899-4252</a>'
     : '<a class="gnb__cta-tel" href="tel:025370123">전화 02-537-0123</a>';
   gnb.appendChild(cta);
 })();

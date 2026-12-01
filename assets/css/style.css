@@ -3727,3 +3727,6 @@ body.has-rchat .quick { bottom: auto; }
 @media (max-width: 760px) { .solo-hero__photo { width: 56%; max-width: 220px; } }
 .nav-open .solo-brand { color: #fff; border-color: rgba(255, 255, 255, .3); }
 .home .band--ivory + .band--ivory { border-top: 1px solid #e1e6ee; }
+/* 카카오톡(케이탑 채널) 제거 2026-12-01 — 휴대폰 아래 고정줄은 전화 상담 · 상담 안내 두 칸 */
+@media (max-width: 760px) { .quick a.quick__more { display: flex; } }
+.home--embed { background: none; overflow: visible; }
