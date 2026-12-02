@@ -3730,3 +3730,7 @@ body.has-rchat .quick { bottom: auto; }
 /* 카카오톡(케이탑 채널) 제거 2026-12-01 — 휴대폰 아래 고정줄은 전화 상담 · 상담 안내 두 칸 */
 @media (max-width: 760px) { .quick a.quick__more { display: flex; } }
 .home--embed { background: none; overflow: visible; }
+/* 법인 소개 — 4인 촬영 사진 */
+.section--flush { padding-top: 0; }
+.teamphoto { margin: 0; border-radius: 22px; overflow: hidden; background: #e9eaec; box-shadow: 0 24px 60px -30px rgba(10, 23, 51, .35); }
+.teamphoto img { display: block; width: 100%; height: auto; }
