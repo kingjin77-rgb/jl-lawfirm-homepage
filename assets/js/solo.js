@@ -70,7 +70,19 @@
     pi.removeAttribute('loading');
     pi.removeAttribute('width');
     pi.removeAttribute('height');
-    hero.querySelector('.solo-hero__photo').appendChild(pi);
+    var box = hero.querySelector('.solo-hero__photo');
+    box.appendChild(pi);
+    var full2 = img.getAttribute('data-full2');   // 두 번째 사진이 있으면 천천히 번갈아 보여준다
+    pi.removeAttribute('data-full2');
+    if (full2 && full && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var alt = pi.cloneNode();
+      alt.src = full2;
+      alt.className = 'solo-alt';
+      alt.alt = '';
+      alt.setAttribute('aria-hidden', 'true');
+      box.appendChild(alt);
+      setInterval(function () { box.classList.toggle('show-alt'); }, 5000);
+    }
   }
   var main = document.querySelector('main');
   main.insertBefore(hero, main.firstChild);

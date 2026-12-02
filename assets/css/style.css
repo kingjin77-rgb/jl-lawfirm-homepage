@@ -3756,3 +3756,7 @@ body.has-rchat .quick { bottom: auto; }
 
 /* v175 PC: 사진 상자를 오른쪽 열 가운데로 — 오른쪽 상담 막대와 간격 확보 */
 @media (min-width: 761px) { .solo-hero .solo-hero__photo { justify-self: center; } }
+
+/* v178 개인 페이지 사진 두 장 교차 — data-full2 */
+.solo-hero__photo img.solo-alt { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s ease; }
+.solo-hero__photo.show-alt img.solo-alt { opacity: 1; }
