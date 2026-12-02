@@ -63,6 +63,8 @@
   acts.appendChild(b);
   if (img) {
     var pi = img.cloneNode();
+    var full = img.getAttribute('data-full');   // 개인 홈페이지는 전신 사진
+    if (full) { pi.src = full; pi.removeAttribute('data-full'); hero.classList.add('is-full'); }
     pi.removeAttribute('loading');
     pi.removeAttribute('width');
     pi.removeAttribute('height');
