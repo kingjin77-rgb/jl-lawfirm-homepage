@@ -3676,7 +3676,8 @@ body.has-rchat .quick { bottom: auto; }
 
 /* 변호사 개인 홈페이지 모드 (solo.js) — ?solo 링크로 열면 같은 페이지가 개인 홈페이지로 바뀐다 */
 .solo-hero, .solo-gnb, .solo-brand { display: none; }
-.is-solo .solo-hero { display: block; }
+.has-lwhero .solo-hero { display: block; }
+.has-lwhero .subhero, .has-lwhero main > section:has(> .container > .lwp-profile) { display: none; }
 .is-solo .solo-gnb { display: flex; }
 .is-solo .solo-brand { display: inline-block; }
 .is-solo :is(.subhero, .gnb:not(.solo-gnb), .btn-track, #members) { display: none; }

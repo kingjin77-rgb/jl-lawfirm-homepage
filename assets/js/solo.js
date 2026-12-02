@@ -1,7 +1,7 @@
 /* 변호사 개인 홈페이지 모드 — 같은 페이지가 링크에 따라 모습을 바꾼다.
    lawyers/<slug>.html?solo  → 개인 홈페이지 (이름 머리·개인 메뉴·다른 구성원 숨김)
-   lawyers/<slug>.html       → 법인 구성원 페이지
-   두 모드는 화면 아래 단추로 오가며, 지원 브라우저에서는 View Transition 으로 형태가 바뀐다.
+   lawyers/<slug>.html       → 법인 구성원 페이지 (같은 큰 첫 화면 + 법인 메뉴 · 다른 구성원)
+   짧은 주소 /<slug>/ 는 ?solo 로 연다.
    내용(사진·경력·업무)은 페이지에 이미 있는 것만 쓴다. */
 (function () {
   'use strict';
@@ -13,11 +13,11 @@
   var nameEl = profile.querySelector('.lwp-profile__name');
   var name = nameEl ? nameEl.firstChild.textContent.trim() : '';
   var en = q('.lwp-profile__name .en');
-  var role = q('.lwp-profile__role');
+  var roleEl = profile.querySelector('.lwp-profile__role');
+  var role = roleEl ? [].map.call(roleEl.children.length ? roleEl.children : [roleEl], function (e) { return e.textContent.trim(); }).filter(Boolean).join(' · ') : '';
   var img = profile.querySelector('img');
   var tagline = profile.querySelector('.lwp-profile__tagline');
   var tel = profile.querySelector('a[href^="tel:"]');
-  var baseTitle = document.title;
 
   /* 섹션마다 이동용 id (영문 소제목 기준) */
   var ids = { 'WORK AREAS': 'work', 'PRACTICE FOCUS': 'work', 'CAREER': 'career', 'COLUMNS': 'columns', 'MEMBERS': 'members' };
@@ -96,30 +96,10 @@
     logo.appendChild(tag);
   }
 
-  /* 모드 전환 단추 */
-  var sw = document.createElement('button');
-  sw.type = 'button';
-  sw.className = 'solo-switch';
-  document.body.appendChild(sw);
-
-  function label() {
-    sw.textContent = root.classList.contains('is-solo')
-      ? '법무법인 제이엘 구성원 페이지로'
-      : name + ' 변호사 개인 홈페이지로';
+  /* 구성원 페이지도 개인 홈페이지처럼 첫 화면을 크게 (김앤장식) — ?solo 는 메뉴까지 개인용으로 */
+  root.classList.add('has-lwhero');
+  if (/[?&]solo/.test(location.search)) {
+    root.classList.add('is-solo');
+    document.title = name + ' 변호사 | 법무법인 제이엘';
   }
-  function set(on) {
-    root.classList.toggle('is-solo', on);
-    history.replaceState(null, '', location.pathname + (on ? '?solo' : '') + location.hash);
-    document.title = on ? name + ' 변호사 | 법무법인 제이엘' : baseTitle;
-    label();
-    window.scrollTo(0, 0);
-  }
-  sw.addEventListener('click', function () {
-    var next = !root.classList.contains('is-solo');
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (document.startViewTransition && !reduce) document.startViewTransition(function () { set(next); });
-    else set(next);
-  });
-
-  if (/[?&]solo\b/.test(location.search)) set(true); else label();
 })();
