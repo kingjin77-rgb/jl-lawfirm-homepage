@@ -3753,3 +3753,6 @@ body.has-rchat .quick { bottom: auto; }
   .quick a.quick__more, .quick a.quick__more:hover { background: #eef1f6; color: #0a1733; }
   .quick a.quick__more::before { background: #0a1733; }
 }
+
+/* v175 PC: 사진 상자를 오른쪽 열 가운데로 — 오른쪽 상담 막대와 간격 확보 */
+@media (min-width: 761px) { .solo-hero .solo-hero__photo { justify-self: center; } }
