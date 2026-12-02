@@ -1,3 +1,4 @@
+import io
 # -*- coding: utf-8 -*-
 """검색·공유용 메타태그와 구조화 데이터를 각 페이지에 주입한다.
 
@@ -403,6 +404,9 @@ def block_for(rel, title, desc, depth):
 def pages():
     out = []
     for p in sorted(glob.glob(os.path.join(BASE, "*.html"))):
+        # 옛 홈페이지 주소용 이동 페이지(meta refresh)는 SEO·사이트맵 대상이 아니다
+        if 'http-equiv="refresh"' in io.open(p, encoding="utf-8").read():
+            continue
         out.append(p)
     for p in sorted(glob.glob(os.path.join(BASE, "lawyers", "*.html"))):
         out.append(p)
