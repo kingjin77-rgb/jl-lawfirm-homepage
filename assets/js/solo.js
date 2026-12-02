@@ -44,7 +44,9 @@
       '</div>' +
       '<div class="solo-hero__photo"></div>' +
     '</div>';
-  hero.querySelector('.solo-hero__name').textContent = name + ' 변호사';
+  var lead = /대표변호사/.test(role);   // 대표변호사는 직함을 앞에 두고 화면을 더 무게 있게
+  if (lead) hero.classList.add('is-lead');
+  hero.querySelector('.solo-hero__name').textContent = lead ? '대표변호사 ' + name : name + ' 변호사';
   hero.querySelector('.solo-hero__en').textContent = en;
   hero.querySelector('.solo-hero__role').textContent = '법무법인 제이엘 · ' + role;
   if (tagline) hero.querySelector('.solo-hero__tag').innerHTML = tagline.innerHTML;
@@ -98,8 +100,8 @@
 
   /* 구성원 페이지도 개인 홈페이지처럼 첫 화면을 크게 (김앤장식) — ?solo 는 메뉴까지 개인용으로 */
   root.classList.add('has-lwhero');
-  if (/[?&]solo/.test(location.search)) {
+  if (/[?&]solo\b/.test(location.search)) {
     root.classList.add('is-solo');
-    document.title = name + ' 변호사 | 법무법인 제이엘';
+    document.title = (lead ? '대표변호사 ' + name : name + ' 변호사') + ' | 법무법인 제이엘';
   }
 })();

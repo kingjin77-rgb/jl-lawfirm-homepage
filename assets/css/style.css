@@ -3738,3 +3738,9 @@ body.has-rchat .quick { bottom: auto; }
 .solo-hero.is-full .solo-hero__photo { aspect-ratio: 2 / 3; max-width: 380px; background: #e6e7e9; }
 .solo-hero.is-full .solo-hero__photo img { animation-duration: 24s; }
 @media (max-width: 760px) { .solo-hero.is-full .solo-hero__photo { width: 60%; max-width: 230px; } }
+/* 대표변호사 — 더 짙은 바탕, 더 큰 사진 */
+.solo-hero.is-lead { background: linear-gradient(120deg, #060f24 0%, #0a1733 50%, #12234a 100%); padding-bottom: 110px; }
+.solo-hero.is-lead::before { background: radial-gradient(closest-side, rgba(169, 188, 232, .14), rgba(169, 188, 232, 0)); }
+@media (min-width: 761px) { .solo-hero.is-lead .solo-hero__in { grid-template-columns: 1fr 1fr; } }
+.solo-hero.is-lead.is-full .solo-hero__photo { max-width: 460px; }
+.solo-hero.is-lead .solo-hero__kicker { color: #c9d4ee; }
