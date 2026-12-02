@@ -3744,3 +3744,12 @@ body.has-rchat .quick { bottom: auto; }
 @media (min-width: 761px) { .solo-hero.is-lead .solo-hero__in { grid-template-columns: 1fr 1fr; } }
 .solo-hero.is-lead.is-full .solo-hero__photo { max-width: 460px; }
 .solo-hero.is-lead .solo-hero__kicker { color: #c9d4ee; }
+/* 휴대폰 — 사진 상자는 가운데, 대표변호사 포함 같은 크기 */
+@media (max-width: 760px) {
+  .solo-hero .solo-hero__photo, .solo-hero.is-full .solo-hero__photo, .solo-hero.is-lead.is-full .solo-hero__photo { justify-self: center; width: 68%; max-width: 280px; }
+  .solo-hero__txt { text-align: left; }
+}
+@media (max-width: 760px) {
+  .quick a.quick__more, .quick a.quick__more:hover { background: #eef1f6; color: #0a1733; }
+  .quick a.quick__more::before { background: #0a1733; }
+}
