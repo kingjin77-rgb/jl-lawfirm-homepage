@@ -2,11 +2,22 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<script>/* 옛 홈페이지(그누보드) 주소로 들어오면 새 페이지로 보낸다 — 네이버·구글에 남은 옛 링크 대응 */
+(function(){var p=location.pathname.toLowerCase(),t=null;
+if(/^\/board\//.test(p))t='/law.html';
+else if(/lawyer|member/.test(p))t='/lawyers.html';
+else if(/jlwork|business|practice/.test(p))t='/practice.html';
+else if(/map|location|contact|qna/.test(p))t='/contact.html';
+else if(/regist/.test(p))t='/registry.html';
+else if(/notice|news|board|column/.test(p))t='/law.html';
+else if(/^\/jl\d*\.html$|intro|greet|about/.test(p))t='/about.html';
+if(t)location.replace(t);})();</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>페이지를 찾을 수 없습니다 | 법무법인 제이엘</title>
 <meta name="description" content="요청하신 페이지가 없거나 주소가 바뀌었습니다. 법무법인 제이엘의 주요 페이지로 이동하실 수 있습니다.">
 <script>document.documentElement.className+=' js';setTimeout(function(){if(!window.JLReveal)document.documentElement.classList.remove('js')},2500);</script>
-<link rel="stylesheet" href="assets/css/style.css?v=175">
+<link rel="stylesheet" href="assets/css/style.css?v=176">
 <!-- SEO:AUTO -->
 <link rel="canonical" href="https://www.jllawfirm.co.kr/404.html">
 <meta name="robots" content="noindex, nofollow">
@@ -159,10 +170,10 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=175" defer></script>
-<script src="assets/js/motion.js?v=175" defer></script>
-<script src="assets/js/gnb.js?v=175" defer></script>
-<script src="assets/js/regpop.js?v=175" defer></script>
-<script src="assets/js/fresh.js?v=175" defer></script>
+<script src="assets/js/main.js?v=176" defer></script>
+<script src="assets/js/motion.js?v=176" defer></script>
+<script src="assets/js/gnb.js?v=176" defer></script>
+<script src="assets/js/regpop.js?v=176" defer></script>
+<script src="assets/js/fresh.js?v=176" defer></script>
 </body>
 </html>
