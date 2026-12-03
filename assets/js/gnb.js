@@ -23,7 +23,7 @@
         { t: '법인 소개', h: 'about.html#intro', d: '업무 범위와 사무소' },
         { t: '구성원의 전문 배경', h: 'about.html#background', d: '자격과 실무 경력' },
         { t: '법률자문 활동', h: 'about.html#advisory', d: '법률자문과 위원 활동' },
-        { t: '구성원', h: 'lawyers.html', d: '구성원변호사 3인 · 소속변호사 3인' },
+        { t: '변호사 소개', h: 'lawyers.html', d: '구성원변호사 3인 · 소속변호사 3인' },
         { t: '오시는 길', h: 'contact.html', d: '서초 본사무소 · 동탄 분사무소' }
       ]
     },

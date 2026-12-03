@@ -177,7 +177,7 @@ def page_html(L, all_lawyers):
     </a>
     <nav class="gnb" aria-label="주메뉴">
       <a href="../about.html">법인소개</a>
-      <a href="../lawyers.html">구성원</a>
+      <a href="../lawyers.html">변호사</a>
       <a href="../practice.html">업무분야</a>
       <a href="../law.html">법률정보</a>
       <a href="../magazine.html">제이엘 매거진</a>
@@ -201,7 +201,7 @@ def page_html(L, all_lawyers):
   <section class="subhero">
     <div class="container subhero__inner">
       <h1>%(name)s<span class="en">%(en)s</span></h1>
-      <p class="breadcrumb"><span>HOME</span><span><a href="../lawyers.html">구성원</a></span><span>%(name)s</span></p>
+      <p class="breadcrumb"><span>HOME</span><span><a href="../lawyers.html">변호사</a></span><span>%(name)s</span></p>
     </div>
   </section>
 
@@ -238,7 +238,7 @@ def page_html(L, all_lawyers):
   <section class="section section--alt">
     <div class="container">
       <div class="sec-head reveal">
-        <h2 class="sec-title"><span class="en">MEMBERS</span><span data-underline>다른 구성원</span></h2>
+        <h2 class="sec-title"><span class="en">MEMBERS</span><span data-underline>다른 변호사</span></h2>
       </div>
       <div class="lwp-others reveal">%(others)s
       </div>

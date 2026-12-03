@@ -77,7 +77,7 @@ PRIORITY = {
 # 이동경로(빵부스러기) — 검색결과에 "홈 > 업무분야" 형태로 노출된다
 CRUMBS = {
     "about.html": ["법인소개"],
-    "lawyers.html": ["구성원"],
+    "lawyers.html": ["변호사 소개"],
     "practice.html": ["업무분야"],
     "corporate.html": ["업무분야", "기업법무"],
     "redevelopment.html": ["업무분야", "재건축·재개발"],
@@ -251,7 +251,7 @@ def crumbs_node(rel, title=""):
         leaf = title.split("|")[0].strip() or rel
         return {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "홈", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "구성원",
+            {"@type": "ListItem", "position": 2, "name": "변호사 소개",
              "item": SITE + "/lawyers.html"},
             {"@type": "ListItem", "position": 3, "name": leaf, "item": SITE + "/" + rel},
         ]}
