@@ -1,12 +1,26 @@
 {
-  "generatedAt": "2026-12-04 06:08",
+  "generatedAt": "2026-12-04 14:36",
   "source": "법제처 국가법령정보 공동활용 (law.go.kr)",
   "counts": {
     "law": 12,
-    "prec": 59,
-    "total": 71
+    "prec": 42,
+    "total": 54
   },
   "items": [
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "손해배상(기)",
+      "summary": "광주지방법원 · 2022가합58532 · 판결 : 항소",
+      "date": "2026.09.17",
+      "meta": {
+        "caseNo": "2022가합58532",
+        "court": "광주지방법원",
+        "keyword": "사해행위취소"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625905",
+      "no": 54
+    },
     {
       "type": "law",
       "category": "기업법무",
@@ -18,7 +32,35 @@
         "ministry": "법무부"
       },
       "link": "https://www.law.go.kr/법령/%EC%83%81%EB%B2%95",
-      "no": 71
+      "no": 53
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "손해배상(기)",
+      "summary": "대법원 · 2026다203203 · 판결",
+      "date": "2026.09.10",
+      "meta": {
+        "caseNo": "2026다203203",
+        "court": "대법원",
+        "keyword": "임대차보증금 반환"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625903",
+      "no": 52
+    },
+    {
+      "type": "prec",
+      "category": "기업법무",
+      "title": "주주총회결의무효확인등의소·주주총회결의부존재확인의소등·주주총회결의무효확인등의소",
+      "summary": "대법원 · 2026다200657 · 판결",
+      "date": "2026.09.10",
+      "meta": {
+        "caseNo": "2026다200657",
+        "court": "대법원",
+        "keyword": "주주총회결의 취소"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625933",
+      "no": 51
     },
     {
       "type": "law",
@@ -31,7 +73,7 @@
         "ministry": "국토교통부"
       },
       "link": "https://www.law.go.kr/법령/%EC%A3%BC%ED%83%9D%EB%B2%95",
-      "no": 70
+      "no": 50
     },
     {
       "type": "law",
@@ -44,21 +86,105 @@
         "ministry": "국토교통부"
       },
       "link": "https://www.law.go.kr/법령/%EA%B3%B5%EC%9D%B5%EC%82%AC%EC%97%85%EC%9D%84%20%EC%9C%84%ED%95%9C%20%ED%86%A0%EC%A7%80%20%EB%93%B1%EC%9D%98%20%EC%B7%A8%EB%93%9D%20%EB%B0%8F%20%EB%B3%B4%EC%83%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
-      "no": 69
+      "no": 49
     },
     {
       "type": "prec",
-      "category": "기업법무",
-      "title": "공사대금등청구의소·건물철거등청구",
-      "summary": "대법원 · 2026다202468 · 판결",
+      "category": "재건축·재개발",
+      "title": "부당이득금",
+      "summary": "대법원 · 2026다202915 · 판결",
+      "date": "2026.09.03",
+      "meta": {
+        "caseNo": "2026다202915",
+        "court": "대법원",
+        "keyword": "관리처분계획 무효"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625379",
+      "no": 48
+    },
+    {
+      "type": "prec",
+      "category": "단체등기",
+      "title": "손해배상(기)",
+      "summary": "대법원 · 2025다212572 · 판결",
+      "date": "2026.09.03",
+      "meta": {
+        "caseNo": "2025다212572",
+        "court": "대법원",
+        "keyword": "소유권이전등기 말소"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625343",
+      "no": 47
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "채무부존재확인·임대료등",
+      "summary": "대법원 · 2024다297384 · 판결",
+      "date": "2026.09.03",
+      "meta": {
+        "caseNo": "2024다297384",
+        "court": "대법원",
+        "keyword": "임대차보증금 반환"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625403",
+      "no": 46
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "손해배상(기)",
+      "summary": "대법원 · 2025다217842 · 판결",
+      "date": "2026.08.13",
+      "meta": {
+        "caseNo": "2025다217842",
+        "court": "대법원",
+        "keyword": "임대차보증금 반환"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624945",
+      "no": 45
+    },
+    {
+      "type": "prec",
+      "category": "하자소송",
+      "title": "법인세경정거부처분취소",
+      "summary": "대법원 · 2022두42020 · 판결",
+      "date": "2026.08.12",
+      "meta": {
+        "caseNo": "2022두42020",
+        "court": "대법원",
+        "keyword": "하자보수"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624495",
+      "no": 44
+    },
+    {
+      "type": "prec",
+      "category": "재건축·재개발",
+      "title": "용역비",
+      "summary": "서울북부지방법원 · 2024가합21963 · 판결 : 항소",
       "date": "2026.07.16",
       "meta": {
-        "caseNo": "2026다202468",
-        "court": "대법원",
-        "keyword": "공사대금"
+        "caseNo": "2024가합21963",
+        "court": "서울북부지방법원",
+        "keyword": "관리처분계획 무효"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624227",
-      "no": 68
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624701",
+      "no": 43
+    },
+    {
+      "type": "prec",
+      "category": "재건축·재개발",
+      "title": "개인정보보호법위반",
+      "summary": "대법원 · 2024도17852 · 판결",
+      "date": "2026.07.16",
+      "meta": {
+        "caseNo": "2024도17852",
+        "court": "대법원",
+        "keyword": "주택재개발정비사업조합"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624225",
+      "no": 42
     },
     {
       "type": "prec",
@@ -72,7 +198,7 @@
         "keyword": "공사대금"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=623711",
-      "no": 67
+      "no": 41
     },
     {
       "type": "law",
@@ -85,7 +211,7 @@
         "ministry": "국토교통부"
       },
       "link": "https://www.law.go.kr/법령/%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95",
-      "no": 66
+      "no": 40
     },
     {
       "type": "law",
@@ -98,7 +224,7 @@
         "ministry": "국토교통부"
       },
       "link": "https://www.law.go.kr/법령/%EB%8F%84%EC%8B%9C%20%EB%B0%8F%20%EC%A3%BC%EA%B1%B0%ED%99%98%EA%B2%BD%EC%A0%95%EB%B9%84%EB%B2%95",
-      "no": 65
+      "no": 39
     },
     {
       "type": "law",
@@ -111,21 +237,7 @@
         "ministry": "국토교통부"
       },
       "link": "https://www.law.go.kr/법령/%EB%B9%88%EC%A7%91%20%EB%B0%8F%20%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%A3%BC%ED%83%9D%20%EC%A0%95%EB%B9%84%EC%97%90%20%EA%B4%80%ED%95%9C%20%ED%8A%B9%EB%A1%80%EB%B2%95",
-      "no": 64
-    },
-    {
-      "type": "prec",
-      "category": "기업법무",
-      "title": "공사대금",
-      "summary": "대법원 · 2026다201517 · 판결",
-      "date": "2026.06.05",
-      "meta": {
-        "caseNo": "2026다201517",
-        "court": "대법원",
-        "keyword": "공사대금"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=623067",
-      "no": 63
+      "no": 38
     },
     {
       "type": "prec",
@@ -139,7 +251,7 @@
         "keyword": "사해행위취소"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622255",
-      "no": 62
+      "no": 37
     },
     {
       "type": "prec",
@@ -153,7 +265,7 @@
         "keyword": "업무상배임"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625219",
-      "no": 61
+      "no": 36
     },
     {
       "type": "law",
@@ -166,7 +278,7 @@
         "ministry": "국토교통부,법무부"
       },
       "link": "https://www.law.go.kr/법령/%EC%83%81%EA%B0%80%EA%B1%B4%EB%AC%BC%20%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95",
-      "no": 60
+      "no": 35
     },
     {
       "type": "prec",
@@ -180,7 +292,35 @@
         "keyword": "이사 해임"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621989",
-      "no": 59
+      "no": 34
+    },
+    {
+      "type": "prec",
+      "category": "재건축·재개발",
+      "title": "매매잔금등청구의소",
+      "summary": "대법원 · 2025다213488 · 판결",
+      "date": "2026.04.30",
+      "meta": {
+        "caseNo": "2025다213488",
+        "court": "대법원",
+        "keyword": "조합설립인가 취소"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=620411",
+      "no": 33
+    },
+    {
+      "type": "prec",
+      "category": "단체등기",
+      "title": "부당이득금반환",
+      "summary": "대법원 · 2025다220178 · 판결",
+      "date": "2026.04.30",
+      "meta": {
+        "caseNo": "2025다220178",
+        "court": "대법원",
+        "keyword": "분양전환"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=620455",
+      "no": 32
     },
     {
       "type": "prec",
@@ -194,7 +334,35 @@
         "keyword": "업무상배임"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=620417",
-      "no": 58
+      "no": 31
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "특수공무집행방해, 허위공문서작성, 허위작성공문서행사, 대통령기록물관리에관한법률위반, 공용서류손상, 직권남용권리행사방해, 대통령등의경호에관한법률위반교사, 범인도피교사",
+      "summary": "서울고등법원 · 2026노212 · 판결",
+      "date": "2026.04.29",
+      "meta": {
+        "caseNo": "2026노212",
+        "court": "서울고등법원",
+        "keyword": "건물명도"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624065",
+      "no": 30
+    },
+    {
+      "type": "prec",
+      "category": "기업법무",
+      "title": "회사에관한소송[이사 보수에 관한 주주총회 결의 시에 주주 겸 이사인 자가 상법 제368조 제3항의 특별이해관계인으로서 의결권이 제한되는지 여부가 문제 된 사건]",
+      "summary": "대법원 · 2025다219931 · 판결",
+      "date": "2026.04.02",
+      "meta": {
+        "caseNo": "2025다219931",
+        "court": "대법원",
+        "keyword": "주주총회결의 취소"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618705",
+      "no": 29
     },
     {
       "type": "prec",
@@ -205,38 +373,10 @@
       "meta": {
         "caseNo": "2025다217883",
         "court": "대법원",
-        "keyword": "주택재개발정비사업조합"
+        "keyword": "조합설립인가 취소"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618533",
-      "no": 57
-    },
-    {
-      "type": "prec",
-      "category": "단체등기",
-      "title": "소유권이전등기말소등[공유물분할을 위한 경매절차에서 매각된 부동산의 매수인이 소유권이전등기청구권의 순위보전을 위한 가등기 및 그에 따른 본등기의 말소를 구하는 사건]",
-      "summary": "대법원 · 2025다217707 · 판결",
-      "date": "2026.03.12",
-      "meta": {
-        "caseNo": "2025다217707",
-        "court": "대법원",
-        "keyword": "소유권이전등기 말소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618541",
-      "no": 56
-    },
-    {
-      "type": "prec",
-      "category": "기업법무",
-      "title": "업무상배임·사전자기록등위작·위작사전자기록등행사[권한 있는 사람이 권한을 남용하여 전자기록에 관한 시스템에 정보를 입력하였는데 입력된 내용이 진실에 부합하는 경우 사전자기록등위작죄에서 말하는 위작의 범위에 해당하는지 여부]",
-      "summary": "대법원 · 2024도9475 · 판결",
-      "date": "2026.02.12",
-      "meta": {
-        "caseNo": "2024도9475",
-        "court": "대법원",
-        "keyword": "업무상배임"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616707",
-      "no": 55
+      "no": 28
     },
     {
       "type": "law",
@@ -249,7 +389,7 @@
         "ministry": "법무부"
       },
       "link": "https://www.law.go.kr/법령/%EB%AF%BC%EC%82%AC%EC%A7%91%ED%96%89%EB%B2%95",
-      "no": 54
+      "no": 27
     },
     {
       "type": "prec",
@@ -263,21 +403,35 @@
         "keyword": "하자보수보증금"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616543",
-      "no": 53
+      "no": 26
     },
     {
       "type": "prec",
-      "category": "단체등기",
-      "title": "임대주택분양전환승인처분취소",
-      "summary": "대법원 · 2025두31007 · 판결",
-      "date": "2026.01.15",
+      "category": "재건축·재개발",
+      "title": "취득세 등 부과처분 취소",
+      "summary": "서울고등법원 · 2024누60369 · 기각",
+      "date": "2026.01.22",
       "meta": {
-        "caseNo": "2025두31007",
-        "court": "대법원",
-        "keyword": "분양전환"
+        "caseNo": "2024누60369",
+        "court": "서울고등법원",
+        "keyword": "주택재개발정비사업조합"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621927",
-      "no": 52
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622889",
+      "no": 25
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "특정범죄가중처벌등에관한법률위반(뇌물)·범죄수익은닉의규제및처벌등에관한법률위반·뇌물공여·범죄수익은닉의규제및처벌등에관한법률위반방조·산림기술진흥및관리에관한법률위반·특정경제범죄가중처벌등에관한법률위반(횡령)·업무상횡령",
+      "summary": "대구고등법원 · 2025노509 · 판결",
+      "date": "2026.01.14",
+      "meta": {
+        "caseNo": "2025노509",
+        "court": "대구고등법원",
+        "keyword": "업무상횡령"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624105",
+      "no": 24
     },
     {
       "type": "prec",
@@ -291,7 +445,7 @@
         "keyword": "업무상횡령"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616025",
-      "no": 51
+      "no": 23
     },
     {
       "type": "law",
@@ -304,7 +458,7 @@
         "ministry": "국토교통부"
       },
       "link": "https://www.law.go.kr/법령/%EB%AF%BC%EA%B0%84%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%EC%97%90%20%EA%B4%80%ED%95%9C%20%ED%8A%B9%EB%B3%84%EB%B2%95",
-      "no": 50
+      "no": 22
     },
     {
       "type": "law",
@@ -317,7 +471,21 @@
         "ministry": "국토교통부,법무부"
       },
       "link": "https://www.law.go.kr/법령/%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95",
-      "no": 49
+      "no": 21
+    },
+    {
+      "type": "prec",
+      "category": "재건축·재개발",
+      "title": "재산세등 부과처분 취소",
+      "summary": "부산고등법원 · 2024누10184 · 처분청 패소",
+      "date": "2025.12.18",
+      "meta": {
+        "caseNo": "2024누10184",
+        "court": "부산고등법원",
+        "keyword": "현금청산금"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619005",
+      "no": 20
     },
     {
       "type": "prec",
@@ -331,7 +499,7 @@
         "keyword": "업무상횡령"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621921",
-      "no": 48
+      "no": 19
     },
     {
       "type": "prec",
@@ -342,24 +510,66 @@
       "meta": {
         "caseNo": "2025다213134",
         "court": "대법원",
-        "keyword": "하자보수"
+        "keyword": "하자담보추급"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613261",
-      "no": 47
+      "no": 18
     },
     {
       "type": "prec",
-      "category": "단체등기",
-      "title": "소유권이전등기말소등",
-      "summary": "제주지방법원 · 2025나1051 · 판결",
-      "date": "2025.09.15",
+      "category": "민사·형사",
+      "title": "공무상표시무효",
+      "summary": "대법원 · 2024도6213 · 판결",
+      "date": "2025.12.04",
       "meta": {
-        "caseNo": "2025나1051",
-        "court": "제주지방법원",
-        "keyword": "소유권이전등기 말소"
+        "caseNo": "2024도6213",
+        "court": "대법원",
+        "keyword": "유치권"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619159",
-      "no": 46
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613165",
+      "no": 17
+    },
+    {
+      "type": "prec",
+      "category": "하자소송",
+      "title": "방화문성능불량하자등에따른손해배상",
+      "summary": "대법원 · 2025다211105 · 판결",
+      "date": "2025.10.16",
+      "meta": {
+        "caseNo": "2025다211105",
+        "court": "대법원",
+        "keyword": "입주자대표회의 손해배상"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612843",
+      "no": 16
+    },
+    {
+      "type": "prec",
+      "category": "하자소송",
+      "title": "보험금",
+      "summary": "대법원 · 2025다207128 · 판결",
+      "date": "2025.09.11",
+      "meta": {
+        "caseNo": "2025다207128",
+        "court": "대법원",
+        "keyword": "공동주택 하자담보책임"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618187",
+      "no": 15
+    },
+    {
+      "type": "prec",
+      "category": "하자소송",
+      "title": "구상금",
+      "summary": "대법원 · 2025다211196 · 판결",
+      "date": "2025.09.04",
+      "meta": {
+        "caseNo": "2025다211196",
+        "court": "대법원",
+        "keyword": "입주자대표회의 손해배상"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615659",
+      "no": 14
     },
     {
       "type": "prec",
@@ -370,94 +580,38 @@
       "meta": {
         "caseNo": "2023나2013051",
         "court": "서울고등법원",
-        "keyword": "하자보수보증금"
+        "keyword": "입주자대표회의 손해배상"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=617233",
-      "no": 45
-    },
-    {
-      "type": "prec",
-      "category": "단체등기",
-      "title": "소유권이전등기말소등기청구의소",
-      "summary": "대법원 · 2024다326749 · 판결",
-      "date": "2025.08.14",
-      "meta": {
-        "caseNo": "2024다326749",
-        "court": "대법원",
-        "keyword": "소유권이전등기 말소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615673",
-      "no": 44
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "임대차보증금[임대차보증금에서 위약벌 및 손해배상예정액을 공제하기로 약정한 임차인에 대해 회생절차가 개시된 경우, 임대인이 회생채권으로 주장할 수 있는 임대차보증금반환채권의 범위가 다투어진 사건]",
-      "summary": "대법원 · 2022다311736 · 판결",
-      "date": "2025.07.18",
-      "meta": {
-        "caseNo": "2022다311736",
-        "court": "대법원",
-        "keyword": "임대차보증금 반환"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=607789",
-      "no": 43
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "구상금등[개인파산절차에서 면책결정의 효력이 우선변제권 있는 임대차보증금반환청구권에 미치는지 문제된 사건]",
-      "summary": "대법원 · 2022다247378 · 판결",
-      "date": "2025.06.12",
-      "meta": {
-        "caseNo": "2022다247378",
-        "court": "대법원",
-        "keyword": "임대차보증금 반환"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=606789",
-      "no": 42
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "건물명도청구의소·손해배상(기)",
-      "summary": "대법원 · 2025다210307 · 판결",
-      "date": "2025.06.12",
-      "meta": {
-        "caseNo": "2025다210307",
-        "court": "대법원",
-        "keyword": "건물명도"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613157",
-      "no": 41
+      "no": 13
     },
     {
       "type": "prec",
       "category": "하자소송",
-      "title": "하자보수비등",
-      "summary": "서울고등법원 · 2020나2027066 · 판결",
-      "date": "2025.05.01",
+      "title": "하자판정처분취소청구의소",
+      "summary": "서울행정법원 · 2024구합53482 · 판결 : 항소",
+      "date": "2025.07.24",
       "meta": {
-        "caseNo": "2020나2027066",
-        "court": "서울고등법원",
-        "keyword": "하자보수"
+        "caseNo": "2024구합53482",
+        "court": "서울행정법원",
+        "keyword": "공동주택 하자담보책임"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614471",
-      "no": 40
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614711",
+      "no": 12
     },
     {
       "type": "prec",
-      "category": "민사·형사",
-      "title": "임대차보증금반환[주택 임차인의 점유 상실 후 마쳐진 임차권등기의 대항력이 문제된 사건]",
-      "summary": "대법원 · 2024다326398 · 판결",
-      "date": "2025.04.15",
+      "category": "하자소송",
+      "title": "손해배상(건)",
+      "summary": "대법원 · 2025다202543 · 판결",
+      "date": "2025.05.15",
       "meta": {
-        "caseNo": "2024다326398",
+        "caseNo": "2025다202543",
         "court": "대법원",
-        "keyword": "임대차보증금 반환"
+        "keyword": "내력구조부 하자"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=605771",
-      "no": 39
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613107",
+      "no": 11
     },
     {
       "type": "law",
@@ -470,105 +624,63 @@
         "ministry": "법무부"
       },
       "link": "https://www.law.go.kr/법령/%EB%B6%80%EB%8F%99%EC%82%B0%EB%93%B1%EA%B8%B0%EB%B2%95",
-      "no": 38
+      "no": 10
     },
     {
       "type": "prec",
-      "category": "단체등기",
-      "title": "이 사건 분양전환권 부여 계약이 매매계약에 해당하는지 여부",
-      "summary": "대법원 · 2024두58418 · 처분청 승소",
-      "date": "2025.01.23",
+      "category": "하자소송",
+      "title": "구상금",
+      "summary": "대법원 · 2024다284289 · 판결",
+      "date": "2024.12.24",
       "meta": {
-        "caseNo": "2024두58418",
+        "caseNo": "2024다284289",
         "court": "대법원",
-        "keyword": "분양전환"
+        "keyword": "하자담보추급"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=423776",
-      "no": 37
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=609379",
+      "no": 9
     },
     {
       "type": "prec",
       "category": "재건축·재개발",
-      "title": "약정금·소유권이전등기[주택재개발정비사업조합을 상대로 보상금 지급 및 토지 소유권이전등기절차의 인수를 구하는 사건]",
-      "summary": "대법원 · 2024다260405 · 판결",
-      "date": "2024.12.12",
+      "title": "취득세 등 부과처분 취소",
+      "summary": "서울행정법원 · 2023구합69749 · 처분청 승소",
+      "date": "2024.11.14",
       "meta": {
-        "caseNo": "2024다260405",
-        "court": "대법원",
-        "keyword": "주택재개발정비사업조합"
+        "caseNo": "2023구합69749",
+        "court": "서울행정법원",
+        "keyword": "현금청산금"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600515",
-      "no": 36
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622905",
+      "no": 8
     },
     {
       "type": "prec",
-      "category": "민사·형사",
-      "title": "유치권확인",
-      "summary": "대법원 · 2024다241152 · 판결",
-      "date": "2024.10.31",
+      "category": "재건축·재개발",
+      "title": "취득세 등 경정거부처분 취소 청구의 소",
+      "summary": "서울행정법원 · 2023구합62168 · 기각",
+      "date": "2024.09.12",
       "meta": {
-        "caseNo": "2024다241152",
-        "court": "대법원",
-        "keyword": "유치권"
+        "caseNo": "2023구합62168",
+        "court": "서울행정법원",
+        "keyword": "현금청산금"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=605189",
-      "no": 35
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622885",
+      "no": 7
     },
     {
       "type": "prec",
-      "category": "단체등기",
-      "title": "이 사건 분양전환권 부여 계약이 매매계약에 해당하는지 여부",
-      "summary": "서울고등법원 · 2024누30535 · 처분청 승소",
-      "date": "2024.10.02",
+      "category": "하자소송",
+      "title": "손해배상(기)",
+      "summary": "서울중앙지방법원 · 2021가합511923 · 판결",
+      "date": "2024.06.27",
       "meta": {
-        "caseNo": "2024누30535",
-        "court": "서울고등법원",
-        "keyword": "분양전환"
+        "caseNo": "2021가합511923",
+        "court": "서울중앙지방법원",
+        "keyword": "하자담보추급"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=420972",
-      "no": 34
-    },
-    {
-      "type": "prec",
-      "category": "기업법무",
-      "title": "손해배상(기)[대표이사 해임을 이유로 손해배상을 구하는 사건]",
-      "summary": "대법원 · 2020다245552 · 판결",
-      "date": "2024.09.13",
-      "meta": {
-        "caseNo": "2020다245552",
-        "court": "대법원",
-        "keyword": "이사 해임"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=241571",
-      "no": 33
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "부동산임의경매[임의경매절차에서 유치권 신고자에 대한 매각기일 등 통지가 누락되었음을 이유로 한 매각불허가결정과 유치권 관련 신고내용을 기재한 매각물건명세서로 인해 매각허가결정이 위법한지 문제된 사건]",
-      "summary": "대법원 · 2023마7896 · 결정",
-      "date": "2024.04.05",
-      "meta": {
-        "caseNo": "2023마7896",
-        "court": "대법원",
-        "keyword": "유치권"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240671",
-      "no": 32
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "건물명도",
-      "summary": "대법원 · 2023다272951 · 판결",
-      "date": "2024.01.11",
-      "meta": {
-        "caseNo": "2023다272951",
-        "court": "대법원",
-        "keyword": "건물명도"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=241109",
-      "no": 31
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625345",
+      "no": 6
     },
     {
       "type": "law",
@@ -581,119 +693,7 @@
         "ministry": "법무부"
       },
       "link": "https://www.law.go.kr/법령/%EC%A7%91%ED%95%A9%EA%B1%B4%EB%AC%BC%EC%9D%98%20%EC%86%8C%EC%9C%A0%20%EB%B0%8F%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
-      "no": 30
-    },
-    {
-      "type": "prec",
-      "category": "단체등기",
-      "title": "대지권이전등기절차이행",
-      "summary": "대법원 · 2022다270613 · 판결",
-      "date": "2023.09.21",
-      "meta": {
-        "caseNo": "2022다270613",
-        "court": "대법원",
-        "keyword": "대지권"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240301",
-      "no": 29
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "주택재개발정비사업조합설립인가처분취소",
-      "summary": "대법원 · 2022두51901 · 판결",
-      "date": "2023.08.18",
-      "meta": {
-        "caseNo": "2022두51901",
-        "court": "대법원",
-        "keyword": "조합설립인가 취소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=236785",
-      "no": 28
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "건물명도(인도)",
-      "summary": "대법원 · 2022다269675 · 판결",
-      "date": "2023.08.18",
-      "meta": {
-        "caseNo": "2022다269675",
-        "court": "대법원",
-        "keyword": "건물명도"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=236459",
-      "no": 27
-    },
-    {
-      "type": "prec",
-      "category": "하자소송",
-      "title": "하자보수보증금등청구의소",
-      "summary": "대법원 · 2023다219417 · 판결",
-      "date": "2023.06.29",
-      "meta": {
-        "caseNo": "2023다219417",
-        "court": "대법원",
-        "keyword": "하자보수보증금"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240583",
-      "no": 26
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "관리처분계획일부무효확인등",
-      "summary": "대법원 · 2022두56586 · 판결",
-      "date": "2023.06.29",
-      "meta": {
-        "caseNo": "2022두56586",
-        "court": "대법원",
-        "keyword": "관리처분계획 무효"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=235539",
-      "no": 25
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "유치권부존재확인",
-      "summary": "대법원 · 2023다204224 · 판결",
-      "date": "2023.05.18",
-      "meta": {
-        "caseNo": "2023다204224",
-        "court": "대법원",
-        "keyword": "유치권"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=239747",
-      "no": 24
-    },
-    {
-      "type": "prec",
-      "category": "하자소송",
-      "title": "하자보수보증금등",
-      "summary": "서울중앙지방법원 · 2019가합591124 · 판결",
-      "date": "2023.02.07",
-      "meta": {
-        "caseNo": "2019가합591124",
-        "court": "서울중앙지방법원",
-        "keyword": "하자보수"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=617231",
-      "no": 23
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "관리처분계획일부무효확인등",
-      "summary": "서울고등법원 · 2021누56376 · 판결",
-      "date": "2022.08.18",
-      "meta": {
-        "caseNo": "2021누56376",
-        "court": "서울고등법원",
-        "keyword": "관리처분계획 무효"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=236917",
-      "no": 22
+      "no": 5
     },
     {
       "type": "prec",
@@ -707,286 +707,48 @@
         "keyword": "근저당권설정등기 말소"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=227689",
-      "no": 21
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "주택재개발정비사업조합설립인가처분취소",
-      "summary": "서울고등법원 · 2020누69092 · 판결",
-      "date": "2022.07.06",
-      "meta": {
-        "caseNo": "2020누69092",
-        "court": "서울고등법원",
-        "keyword": "조합설립인가 취소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238671",
-      "no": 20
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "총회결의무효확인등[지역주택조합가입계약이 이행불능 또는 사정변경으로 인해 해제되었는지 여부가 문제된 사건]",
-      "summary": "대법원 · 2021다286116 · 판결",
-      "date": "2022.05.12",
-      "meta": {
-        "caseNo": "2021다286116",
-        "court": "대법원",
-        "keyword": "총회결의 무효"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=221777",
-      "no": 19
-    },
-    {
-      "type": "prec",
-      "category": "단체등기",
-      "title": "대지권지분이전등기청구의소",
-      "summary": "대법원 · 2020다278170 · 판결",
-      "date": "2021.11.11",
-      "meta": {
-        "caseNo": "2020다278170",
-        "court": "대법원",
-        "keyword": "대지권"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219761",
-      "no": 18
-    },
-    {
-      "type": "prec",
-      "category": "단체등기",
-      "title": "지료·대지권지분매도",
-      "summary": "대법원 · 2020다286638 · 판결",
-      "date": "2021.06.24",
-      "meta": {
-        "caseNo": "2020다286638",
-        "court": "대법원",
-        "keyword": "대지권"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219489",
-      "no": 17
-    },
-    {
-      "type": "prec",
-      "category": "하자소송",
-      "title": "손해배상(기)[의무관리대상 공동주택의 입주자인 원고들이 입주자대표회의인 피고를 상대로, 한국전력공사로부터 단일계약방식으로 공급된 전기에 대한 사용료 납부대행을 위하여 피고가 세대별 부담액을 산정·징수함에 있어 주택용 저압요금단가를 적용하여 전용부분 전기료를 초과징수하고 그 초과금을 공용부분 전기료에 충당한 행위가 주택법령 및 관리규약상 사용료의 용도 외 목적 사용금지의무에 반한다고 주장하며 불법행위에 기한 손해배상청구를 하는 사건]",
-      "summary": "대법원 · 2016다224879 · 판결",
-      "date": "2021.04.29",
-      "meta": {
-        "caseNo": "2016다224879",
-        "court": "대법원",
-        "keyword": "입주자대표회의 손해배상"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=216693",
-      "no": 16
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "현금청산금청구의소",
-      "summary": "대법원 · 2017두48437 · 판결",
-      "date": "2021.04.29",
-      "meta": {
-        "caseNo": "2017두48437",
-        "court": "대법원",
-        "keyword": "현금청산금"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226863",
-      "no": 15
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "주택재개발정비사업조합설립인가처분취소",
-      "summary": "서울행정법원 · 2019구합73055 · 판결",
-      "date": "2020.11.20",
-      "meta": {
-        "caseNo": "2019구합73055",
-        "court": "서울행정법원",
-        "keyword": "조합설립인가 취소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238705",
-      "no": 14
-    },
-    {
-      "type": "prec",
-      "category": "기업법무",
-      "title": "주주총회결의취소의소",
-      "summary": "대법원 · 2015다255258 · 판결",
-      "date": "2019.02.14",
-      "meta": {
-        "caseNo": "2015다255258",
-        "court": "대법원",
-        "keyword": "주주총회결의 취소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205374",
-      "no": 13
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "조합총회결의무효확인",
-      "summary": "대법원 · 2018다227520 · 판결",
-      "date": "2019.01.31",
-      "meta": {
-        "caseNo": "2018다227520",
-        "court": "대법원",
-        "keyword": "총회결의 무효"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204477",
-      "no": 12
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "관리처분계획무효확인의소",
-      "summary": "대법원 · 2018두55753 · 판결",
-      "date": "2019.01.17",
-      "meta": {
-        "caseNo": "2018두55753",
-        "court": "대법원",
-        "keyword": "관리처분계획 무효"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204340",
-      "no": 11
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "조합총회결의무효확인",
-      "summary": "서울고등법원 · 2017나2044269 · 판결",
-      "date": "2018.04.06",
-      "meta": {
-        "caseNo": "2017나2044269",
-        "court": "서울고등법원",
-        "keyword": "총회결의 무효"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=224767",
-      "no": 10
-    },
-    {
-      "type": "prec",
-      "category": "기업법무",
-      "title": "주주총회결의취소청구의소",
-      "summary": "대법원 · 2016다267722 · 판결",
-      "date": "2017.08.29",
-      "meta": {
-        "caseNo": "2016다267722",
-        "court": "대법원",
-        "keyword": "주주총회결의 취소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195510",
-      "no": 9
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "현금청산금 청구의 소",
-      "summary": "서울고등법원 · 2015누51998 · 판결",
-      "date": "2017.05.17",
-      "meta": {
-        "caseNo": "2015누51998",
-        "court": "서울고등법원",
-        "keyword": "현금청산금"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=216743",
-      "no": 8
-    },
-    {
-      "type": "prec",
-      "category": "기업법무",
-      "title": "주주총회결의취소",
-      "summary": "대법원 · 2015다248342 · 전원합의체 판결",
-      "date": "2017.03.23",
-      "meta": {
-        "caseNo": "2015다248342",
-        "court": "대법원",
-        "keyword": "주주총회결의 취소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=184631",
-      "no": 7
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "현금청산금 청구의 소",
-      "summary": "서울행정법원 · 2014구합61231 · 판결",
-      "date": "2015.07.02",
-      "meta": {
-        "caseNo": "2014구합61231",
-        "court": "서울행정법원",
-        "keyword": "현금청산금"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=216787",
-      "no": 6
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "매도·매도청구",
-      "summary": "대법원 · 2011다46128 · 판결",
-      "date": "2014.05.29",
-      "meta": {
-        "caseNo": "2011다46128",
-        "court": "대법원",
-        "keyword": "매도청구"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173772",
-      "no": 5
-    },
-    {
-      "type": "prec",
-      "category": "기업법무",
-      "title": "이사해임취소",
-      "summary": "대법원 · 2011다41741 · 판결",
-      "date": "2013.11.28",
-      "meta": {
-        "caseNo": "2011다41741",
-        "court": "대법원",
-        "keyword": "이사 해임"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=171809",
       "no": 4
     },
     {
       "type": "prec",
-      "category": "재건축·재개발",
-      "title": "주택재개발정비사업조합설립무효확인청구",
-      "summary": "대법원 · 2010두16394 · 판결",
-      "date": "2013.01.10",
+      "category": "하자소송",
+      "title": "하자보수보증금등",
+      "summary": "서울고등법원 · 2014나55927 · 판결",
+      "date": "2015.05.01",
       "meta": {
-        "caseNo": "2010두16394",
-        "court": "대법원",
-        "keyword": "주택재개발정비사업조합"
+        "caseNo": "2014나55927",
+        "court": "서울고등법원",
+        "keyword": "내력구조부 하자"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=167434",
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207554",
       "no": 3
     },
     {
       "type": "prec",
-      "category": "재건축·재개발",
-      "title": "매도청구·재건축결의무효확인",
-      "summary": "대법원 · 2005다68769 · 판결",
-      "date": "2006.11.23",
+      "category": "하자소송",
+      "title": "손해배상(기)",
+      "summary": "대법원 · 2012다93619 · 판결",
+      "date": "2014.10.15",
       "meta": {
-        "caseNo": "2005다68769",
+        "caseNo": "2012다93619",
         "court": "대법원",
-        "keyword": "매도청구"
+        "keyword": "내력구조부 하자"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68353",
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193194",
       "no": 2
     },
     {
       "type": "prec",
-      "category": "재건축·재개발",
-      "title": "구분소유권등매도청구등",
-      "summary": "대법원 · 2005다19552 · 판결",
-      "date": "2006.02.23",
+      "category": "하자소송",
+      "title": "성공보수금",
+      "summary": "부산고등법원 · 2013나8601 · 판결 : 확정",
+      "date": "2014.03.25",
       "meta": {
-        "caseNo": "2005다19552",
-        "court": "대법원",
-        "keyword": "매도청구"
+        "caseNo": "2013나8601",
+        "court": "부산고등법원",
+        "keyword": "하자진단 감정"
       },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193962",
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173215",
       "no": 1
     }
   ]
