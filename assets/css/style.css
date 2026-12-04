@@ -3760,3 +3760,9 @@ body.has-rchat .quick { bottom: auto; }
 /* v178 개인 페이지 사진 두 장 교차 — data-full2 */
 .solo-hero__photo img.solo-alt { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s ease; }
 .solo-hero__photo.show-alt img.solo-alt { opacity: 1; }
+
+/* v183 매거진 주간 판례 브리핑 — 호수·발행일·분야 요약 줄, 지난 호 접이식 */
+.brief-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin: 0 0 18px; font-size: var(--fs-body); color: var(--navy); }
+.brief-head strong { font-size: 22px; font-weight: 800; }
+.brief-past { display: grid; gap: 10px; margin-top: 36px; }
+.brief-past:empty { display: none; }

@@ -88,6 +88,11 @@ PREC_QUERIES = [
 # 법원 판결의 표준 사건번호(2025다218322, 2023나2013051 …).
 # "인천지방법원-2026-가단-205096" 처럼 생긴 것은 조세 쪽 자료라
 # 법제처 판례 페이지에서 원문이 열리지 않는다(오류페이지). 싣지 않는다.
+# 본문검색으로 들어온 판례(사건명에 분야 키워드 없음)는 기준을 더 좁힌다.
+# 행정사건의 "처분의 하자"가 하자소송으로, 조세사건이 등기·재건축으로 섞이는 것을 막는다.
+BODY_NEED = {"하자소송": ("하자보수", "하자담보", "하자보증", "하자로 인한 손해배상")}
+BODY_BAN = ("부과처분", "경정거부", "경정청구", "소청심사", "요양급여", "허가처분", "불허가")
+
 CASE_NO = re.compile(r"^\d{4}[가-힣]{1,3}\d+$")
 PREC_URL = "https://www.law.go.kr/LSW/precInfoP.do?precSeq=%s"
 
@@ -222,7 +227,10 @@ def collect_precedents(oc, per_query=3, pool=20):
                         not any(w in name for w in must) and not it.get("_body")):
                     dropped["분야"] += 1
                     continue
-                need = () if any(w in name for w in must) else tuple(must)
+                need = () if any(w in name for w in must) else BODY_NEED.get(cat, tuple(must))
+                if need and any(w in name for w in BODY_BAN):
+                    dropped["분야"] += 1
+                    continue
                 seen.add(case_no)
                 took += 1
                 out.append({

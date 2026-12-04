@@ -6,7 +6,7 @@
 <title>제이엘 매거진 | 법무법인 제이엘</title>
 <meta name="description" content="법무법인 제이엘이 직접 작성한 공동주택 분양공고 검토보고서와 입주자 법률 이슈 분석 — 제이엘 매거진.">
 <script>document.documentElement.className+=' js';setTimeout(function(){if(!window.JLReveal)document.documentElement.classList.remove('js')},2500);</script>
-<link rel="stylesheet" href="assets/css/style.css?v=182">
+<link rel="stylesheet" href="assets/css/style.css?v=183">
 <!-- SEO:AUTO -->
 <link rel="canonical" href="https://www.jllawfirm.co.kr/magazine.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -113,6 +113,23 @@
     </div>
   </section>
 
+  <!-- 주간 판례 브리핑 — 매주 월요일 자동 발행 (tools/make_weekly_brief.py → data/briefs.json) -->
+  <section class="section section--alt" id="brief" hidden data-brief>
+    <div class="container">
+      <div class="sec-head reveal">
+        <h2 class="sec-title"><span class="en">WEEKLY BRIEF</span><span data-underline>주간 판례 브리핑</span></h2>
+        <p class="sec-desc">
+          <span class="s">매주 월요일, 새로 공개된 판결을 분야별로 묶어 발행합니다.</span>
+          <span class="s">법제처 국가법령정보센터 원문과 대조한 판결만 싣습니다.</span>
+          <span class="s">사건명을 누르면 판결 원문이 열립니다.</span>
+        </p>
+      </div>
+      <p class="brief-head reveal" data-brief-head></p>
+      <div class="board-list reveal" data-brief-list></div>
+      <div class="brief-past" data-brief-past></div>
+    </div>
+  </section>
+
   <!-- THE ASSET 발행호 -->
   <section class="section" id="asset">
     <div class="container">
@@ -215,11 +232,12 @@
   <a class="quick__top" href="#top"><b>TOP</b></a>
 </div>
 
-<script src="assets/js/main.js?v=182" defer></script>
-<script src="assets/js/motion.js?v=182" defer></script>
-<script src="assets/js/gnb.js?v=182" defer></script>
-<script src="assets/js/regpop.js?v=182" defer></script>
-<script src="assets/js/magazine.js?v=182" defer></script>
-<script src="assets/js/fresh.js?v=182" defer></script>
+<script src="assets/js/main.js?v=183" defer></script>
+<script src="assets/js/motion.js?v=183" defer></script>
+<script src="assets/js/gnb.js?v=183" defer></script>
+<script src="assets/js/regpop.js?v=183" defer></script>
+<script src="assets/js/magazine.js?v=183" defer></script>
+<script src="assets/js/brief.js?v=183" defer></script>
+<script src="assets/js/fresh.js?v=183" defer></script>
 </body>
 </html>
