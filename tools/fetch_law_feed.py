@@ -192,6 +192,19 @@ def collect_precedents(oc, per_query=3, pool=20):
                       and any(w in (r.get("사건명") or "") for w in must)]
                 if len(got) < pool or len(ok) >= per_query * 2:
                     break
+            # 사건명 검색만으로는 최근 판결을 놓친다 — 최신 판결은 "손해배상(기)"처럼
+            # 사건명이 일반적인 경우가 많다. 본문검색(search=2) 첫 쪽을 더해 선고일순으로 섞고,
+            # 사건명에 키워드가 없는 건은 원문 대조 때 판시사항·판결요지로 분야를 확인한다.
+            try:
+                d = fetch("lawSearch.do", {"OC": oc, "target": "prec", "type": "JSON",
+                                           "query": query, "display": pool, "sort": "ddes",
+                                           "search": 2})
+                for r in as_list(d.get("PrecSearch", {}).get("prec")):
+                    r["_body"] = True
+                    rows.append(r)
+            except Exception as e:
+                print("  [warn] 본문검색 %s: %s" % (query, e), file=sys.stderr)
+            rows.sort(key=lambda r: str(r.get("선고일자") or "").replace(".", ""), reverse=True)
             took = 0
             for it in rows:
                 if took >= per_query:
@@ -205,9 +218,11 @@ def collect_precedents(oc, per_query=3, pool=20):
                 if not CASE_NO.match(case_no) or not court or not seq.isdigit():
                     dropped["형식"] += 1
                     continue
-                if not any(w in name for w in must) or any(w in name for w in ban):
+                if any(w in name for w in ban) or (
+                        not any(w in name for w in must) and not it.get("_body")):
                     dropped["분야"] += 1
                     continue
+                need = () if any(w in name for w in must) else tuple(must)
                 seen.add(case_no)
                 took += 1
                 out.append({
@@ -219,6 +234,7 @@ def collect_precedents(oc, per_query=3, pool=20):
                     "sortKey": str(it.get("선고일자") or "").replace(".", ""),
                     "meta": {"caseNo": case_no, "court": court, "keyword": query},
                     "link": PREC_URL % seq,
+                    "_need": need,
                 })
             if took < per_query:
                 print("  [few ] %s: %d건" % (query, took), file=sys.stderr)
@@ -265,6 +281,14 @@ def verify(it, tries=3):
                 head = re.sub(r"\[.*$", "", it["title"])[:8]
                 if head and head not in html.replace("&middot;", "·"):
                     why = "사건명 불일치"
+                elif it.get("_need"):
+                    # 본문검색으로 온 건: 판시사항·판결요지(전문 앞부분)에 분야 키워드가 있어야 싣는다
+                    text = re.sub(r"<[^>]+>", " ", html)
+                    i = text.find("판시사항")
+                    j = text.find("【전", i) if i >= 0 else -1
+                    gist = text[i:j if j > i else i + 4000] if i >= 0 else ""
+                    if not any(w in gist for w in it["_need"]):
+                        why = "분야 안 맞음(요지)"
     if why:
         print("  [drop] %s %s: %s" % (it["type"], it["title"][:30], why), file=sys.stderr)
         return False
@@ -326,6 +350,7 @@ def main():
     for i, it in enumerate(items):
         it["no"] = len(items) - i
         it.pop("sortKey", None)
+        it.pop("_need", None)
 
     payload = {
         "generatedAt": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
