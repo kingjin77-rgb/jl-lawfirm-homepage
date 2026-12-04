@@ -291,10 +291,16 @@ def verify(it, tries=3):
                     why = "사건명 불일치"
                 elif it.get("_need"):
                     # 본문검색으로 온 건: 판시사항·판결요지(전문 앞부분)에 분야 키워드가 있어야 싣는다
-                    text = re.sub(r"<[^>]+>", " ", html)
-                    i = text.find("판시사항")
-                    j = text.find("【전", i) if i >= 0 else -1
-                    gist = text[i:j if j > i else i + 4000] if i >= 0 else ""
+                    # 페이지 스크립트에도 "판시사항" 글자가 있다 — 본문 표지 【판시사항】부터 【참조조문】 앞까지만 본다
+                    text = re.sub(r"<script.*?</script>", " ", html, flags=re.S)
+                    text = unescape(re.sub(r"<[^>]+>", " ", text))
+                    i = text.find("【판시사항】")
+                    if i < 0:
+                        i = text.find("【판결요지】")
+                    j = text.find("【참조조문】", i)
+                    if j < 0:
+                        j = text.find("【전문】", i)
+                    gist = text[i:j] if 0 <= i < j else ""
                     if not any(w in gist for w in it["_need"]):
                         why = "분야 안 맞음(요지)"
     if why:
