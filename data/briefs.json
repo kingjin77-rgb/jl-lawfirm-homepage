@@ -1,0 +1,76 @@
+{
+  "updatedAt": "2026.12.04",
+  "issues": [
+    {
+      "no": 1,
+      "date": "2026.12.04",
+      "summary": "재건축·재개발 2건 · 단체등기 1건 · 민사·형사 4건 · 기업법무 1건",
+      "items": [
+        {
+          "category": "재건축·재개발",
+          "title": "부당이득금",
+          "court": "대법원",
+          "caseNo": "2026다202915",
+          "date": "2026.09.03",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625379"
+        },
+        {
+          "category": "재건축·재개발",
+          "title": "용역비",
+          "court": "서울북부지방법원",
+          "caseNo": "2024가합21963",
+          "date": "2026.07.16",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624701"
+        },
+        {
+          "category": "단체등기",
+          "title": "손해배상(기)",
+          "court": "대법원",
+          "caseNo": "2025다212572",
+          "date": "2026.09.03",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625343"
+        },
+        {
+          "category": "민사·형사",
+          "title": "손해배상(기)",
+          "court": "광주지방법원",
+          "caseNo": "2022가합58532",
+          "date": "2026.09.17",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625905"
+        },
+        {
+          "category": "민사·형사",
+          "title": "손해배상(기)",
+          "court": "대법원",
+          "caseNo": "2026다203203",
+          "date": "2026.09.10",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625903"
+        },
+        {
+          "category": "민사·형사",
+          "title": "채무부존재확인·임대료등",
+          "court": "대법원",
+          "caseNo": "2024다297384",
+          "date": "2026.09.03",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625403"
+        },
+        {
+          "category": "민사·형사",
+          "title": "손해배상(기)",
+          "court": "대법원",
+          "caseNo": "2025다217842",
+          "date": "2026.08.13",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624945"
+        },
+        {
+          "category": "기업법무",
+          "title": "주주총회결의무효확인등의소·주주총회결의부존재확인의소등·주주총회결의무효확인등의소",
+          "court": "대법원",
+          "caseNo": "2026다200657",
+          "date": "2026.09.10",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625933"
+        }
+      ]
+    }
+  ]
+}
