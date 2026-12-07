@@ -4,7 +4,8 @@ law-feed.json 은 fetch_law_feed.py 가 법제처 원문을 열어 대조한 항
 여기서는 문장을 새로 쓰지 않는다(법령·판례는 원문 대조 원칙). 지난 호에 실리지
 않은 판례만 골라 한 호로 묶고, 사건명·법원·사건번호·선고일·원문 링크만 싣는다.
 
-새 판례가 없는 주에는 발행하지 않는다. 같은 날 두 번 돌려도 호가 늘지 않는다.
+새 판례가 없는 주에는 발행하지 않는다. 같은 주(월~일)에 두 번 돌려도 호가 늘지 않는다
+(월요일 예약이 밀릴 때를 대비해 화·수에도 돌린다).
 """
 import json
 import os
@@ -24,10 +25,14 @@ def rank(cat):
     return ORDER.index(cat) if cat in ORDER else 99
 
 
+def week(d):
+    return datetime.strptime(d, "%Y.%m.%d").isocalendar()[:2]
+
+
 def build(feed, prev, today):
     issues = prev.get("issues", [])
-    if issues and issues[0]["date"] == today:
-        return prev, False                       # 오늘 이미 발행
+    if issues and week(issues[0]["date"]) == week(today):
+        return prev, False                       # 이번 주 이미 발행
     # seen: 발행 때 피드에 있던 판결 전부(첫 호에 다 못 실은 옛 판결이 다음 호로 넘어가지 않게)
     done = set(prev.get("seen", [])) | {p["caseNo"] for i in issues for p in i["items"]}
     precs = [p for p in feed.get("items", []) if p.get("type") == "prec"]
@@ -91,6 +96,11 @@ def _selftest():
     assert [x["caseNo"] for x in a["issues"][0]["items"]] == ["2026다4", "2026다1", "2026다2"]
     _, made = build(feed, a, "2026.12.07")
     assert not made                                    # 같은 날 재실행
+    feed2 = {"items": feed["items"] + [p("2026다8", "2026.08.03")]}
+    _, made = build(feed2, a, "2026.12.09")
+    assert not made                                    # 같은 주 수요일 보충 실행
+    _, made = build(feed2, a, "2026.12.14")
+    assert made                                        # 다음 주 월요일엔 발행
     _, made = build(feed, a, "2026.12.14")
     assert not made                                    # 새 판례 없음
     feed["items"].append(p("2026다3", "2026.09.01"))

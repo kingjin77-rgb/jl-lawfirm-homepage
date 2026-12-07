@@ -79,11 +79,12 @@ def esc(s):
 
 
 def commentary_html(c):
+    # 자동 게시(검토 변호사가 기한 안에 누르지 않음)는 검토자 이름을 달지 않는다
+    by = c.get("approvedAt", "") if c.get("auto") else "검토 %s 변호사 · %s" % (c.get("reviewer", ""), c.get("approvedAt", ""))
     ps = "".join("<p>%s</p>" % esc(p) for p in c["paragraphs"])
     return ('<section class="caseart__part caseart__note" data-commentary>'
             '<h3>제이엘 해설</h3><div class="caseart__text">%s</div>'
-            '<p class="caseart__by">검토 %s 변호사 · %s</p></section>') % (
-        ps, esc(c.get("reviewer", "")), esc(c.get("approvedAt", "")))
+            '<p class="caseart__by">%s</p></section>') % (ps, esc(by))
 
 
 def body_html(item, sec, title, c=None):
@@ -187,7 +188,7 @@ def main():
 
 
 def refresh():
-    """승인된 해설이 들어왔는데 기사에 아직 없으면 그 기사만 다시 만든다."""
+    """해설 파일 유무와 기사가 어긋나는 기사만 다시 만든다(들어오면 붙이고, 내려가면 뗀다)."""
     with open(BRIEFS, encoding="utf-8") as f:
         briefs = json.load(f)
     with io.open(TEMPLATE, encoding="utf-8") as f:
@@ -201,7 +202,10 @@ def refresh():
             seq = re.search(r"precSeq=(\d+)", item["link"]).group(1)
             c = load_commentary(seq)
             path = os.path.join(BASE, rel)
-            if not c or (os.path.exists(path) and "data-commentary" in io.open(path, encoding="utf-8").read()):
+            if not os.path.exists(path):
+                continue
+            cur = io.open(path, encoding="utf-8").read()
+            if (commentary_html(c) in cur) if c else ("data-commentary" not in cur):
                 continue
             sec = sections(fetch(item["link"]))
             if "판시사항" not in sec:
@@ -209,7 +213,7 @@ def refresh():
             with io.open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(render(template, item, sec, c))
             n += 1
-            print("  [note] %s 해설 반영 → %s" % (item["caseNo"], rel))
+            print("  [note] %s 해설 %s → %s" % (item["caseNo"], "반영" if c else "제거", rel))
     print("해설 반영 %d건" % n)
     return 0
 
@@ -232,6 +236,8 @@ def _selftest():
     assert "data-commentary" not in d
     d2 = render(tpl, it, s, {"reviewer": "하혜용", "approvedAt": "2026.12.08", "paragraphs": ["해설 <b>"]})
     assert "제이엘 해설" in d2 and "해설 &lt;b&gt;" in d2 and "검토 하혜용 변호사" in d2
+    d3 = render(tpl, it, s, {"reviewer": "", "auto": True, "approvedAt": "2026.12.11", "paragraphs": ["x"]})
+    assert "제이엘 해설" in d3 and "검토 " not in d3 and "2026.12.11" in d3
     assert 'href="../assets/a.css"' in d and 'href="../index.html"' in d and "SEO:AUTO" not in d
     assert "old" not in d and 'class="section cta"' in d and "brief.js" not in d
     assert 'href="https://www.law.go.kr' in d and "<title>갑의 요건 및 범위 | 판례 요지" in d
