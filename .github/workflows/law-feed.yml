@@ -29,14 +29,20 @@ jobs:
       - name: 주간 판례 브리핑 발행
         run: python tools/make_weekly_brief.py
 
+      - name: 판례 요지 기사 게시
+        run: |
+          python tools/make_case_articles.py
+          python tools/seo.py
+          python tools/check.py
+
       - name: 변경분 커밋
         run: |
-          if git diff --quiet -- data/law-feed.json && git diff --quiet -- data/briefs.json && [ -z "$(git ls-files --others --exclude-standard data/briefs.json)" ]; then
+          if git diff --quiet -- data/law-feed.json data/briefs.json && [ -z "$(git ls-files --others --exclude-standard data cases)" ]; then
             echo "변경 없음 — 커밋 생략"
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/law-feed.json && { [ ! -f data/briefs.json ] || git add data/briefs.json; }
+          git add -A data cases sitemap.xml
           git commit -m "법률정보 피드 자동 갱신 ($(TZ=Asia/Seoul date +%Y-%m-%d))"
           git pull --rebase origin main && git push

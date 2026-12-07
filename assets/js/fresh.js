@@ -27,8 +27,8 @@
     location.replace(url);
   }
 
-  // 변호사 개별 페이지는 한 단 아래에 있어 경로 앞을 맞춰 준다
-  var up = /\/lawyers\//.test(location.pathname) ? '../' : '';
+  // 변호사 개별 페이지·판례 요지 기사는 한 단 아래에 있어 경로 앞을 맞춰 준다
+  var up = /\/(lawyers|cases)\//.test(location.pathname) ? '../' : '';
 
   fetch(up + 'version.json?_=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { return r.ok ? r.json() : null; })

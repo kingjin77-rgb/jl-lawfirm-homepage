@@ -96,7 +96,7 @@ def main():
     os.chdir(BASE)
     write = '--write' in sys.argv
     total = 0
-    for f in sorted(glob.glob('*.html')) + sorted(glob.glob('lawyers/*.html')):
+    for f in sorted(glob.glob('*.html')) + sorted(glob.glob('lawyers/*.html')) + sorted(glob.glob('cases/*.html')):
         c = handle(f, write)
         if c:
             print('%s — %d곳' % (f, c))

@@ -10,11 +10,14 @@
   };
   function rows(items) {
     return items.map(function (x, i) {
-      return '<article class="board-item is-prec">' +
-        '<a href="' + esc(x.link) + '" target="_blank" rel="noopener">' +
+      // 판례 요지 기사가 있으면 우리 기사로, 없으면 법제처 원문으로
+      var a = x.article ? '<a href="' + esc(x.article) + '">'
+                        : '<a href="' + esc(x.link) + '" target="_blank" rel="noopener">';
+      return '<article class="board-item is-prec">' + a +
           '<span class="board-no">' + String(i + 1).padStart(2, '0') + '</span>' +
           '<span class="board-cate">' + esc(x.category) + '</span>' +
           '<span class="board-tit"><strong>' + esc(x.title) + '</strong>' +
+            (x.article ? '<em class="brief-tag">요지 보기</em>' : '') +
             '<p>' + esc(x.court) + ' · ' + esc(x.caseNo) + '</p></span>' +
           '<span class="board-date">' + esc(x.date) + '</span>' +
           '<span class="board-go">&#8594;</span>' +

@@ -247,6 +247,14 @@ def branch_nodes():
 
 
 def crumbs_node(rel, title=""):
+    if rel.startswith("cases/"):
+        leaf = title.split("|")[0].strip() or rel
+        return {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "홈", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "제이엘 매거진",
+             "item": SITE + "/magazine.html"},
+            {"@type": "ListItem", "position": 3, "name": leaf, "item": SITE + "/" + rel},
+        ]}
     if rel.startswith("lawyers/"):
         leaf = title.split("|")[0].strip() or rel
         return {"@type": "BreadcrumbList", "itemListElement": [
@@ -409,6 +417,9 @@ def pages():
             continue
         out.append(p)
     for p in sorted(glob.glob(os.path.join(BASE, "lawyers", "*.html"))):
+        out.append(p)
+    # 판례 요지 기사 — tools/make_case_articles.py 가 매주 만든다
+    for p in sorted(glob.glob(os.path.join(BASE, "cases", "*.html"))):
         out.append(p)
     for p in sorted(glob.glob(os.path.join(BASE, "admin", "*.html"))):
         out.append(p)

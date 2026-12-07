@@ -32,7 +32,7 @@ def main():
     os.chdir(BASE)
     changed = 0
     # 직원용 admin 페이지도 함께 올린다 — 안 올리면 고친 등기업무 스크립트가 옛 캐시로 뜬다
-    for p in sorted(glob.glob('*.html') + glob.glob('lawyers/*.html') + glob.glob('magazine/*.html')
+    for p in sorted(glob.glob('*.html') + glob.glob('lawyers/*.html') + glob.glob('magazine/*.html') + glob.glob('cases/*.html')
                     + glob.glob('admin/*.html')):
         s = io.open(p, encoding='utf-8').read()
         orig = s

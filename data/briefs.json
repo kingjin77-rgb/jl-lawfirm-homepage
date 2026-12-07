@@ -12,7 +12,8 @@
           "court": "대법원",
           "caseNo": "2026다202915",
           "date": "2026.09.03",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625379"
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625379",
+          "article": "cases/case-625379.html"
         },
         {
           "category": "재건축·재개발",
@@ -20,7 +21,8 @@
           "court": "서울북부지방법원",
           "caseNo": "2024가합21963",
           "date": "2026.07.16",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624701"
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624701",
+          "article": "cases/case-624701.html"
         },
         {
           "category": "단체등기",
@@ -70,7 +72,8 @@
           "date": "2026.09.10",
           "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625933"
         }
-      ]
+      ],
+      "articlesDone": true
     }
   ],
   "seen": [

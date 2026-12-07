@@ -3766,3 +3766,15 @@ body.has-rchat .quick { bottom: auto; }
 .brief-head strong { font-size: 22px; font-weight: 800; }
 .brief-past { display: grid; gap: 10px; margin-top: 36px; }
 .brief-past:empty { display: none; }
+
+/* v184 판례 요지 기사(cases/) — 원문 인용 본문 */
+.brief-tag { display: inline-block; margin-left: 10px; padding: 2px 9px; border-radius: 999px; font-style: normal; font-size: 13px; font-weight: 700; color: var(--navy); background: var(--navy-soft); vertical-align: 2px; }
+.caseart { max-width: 860px; }
+.caseart__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: var(--fs-body); color: var(--navy); }
+.caseart__title { margin: 18px 0 10px; font-size: clamp(24px, 3vw, 32px); line-height: 1.4; font-weight: 800; color: var(--navy); word-break: keep-all; }
+.caseart__case { font-size: var(--fs-body); color: var(--gray-700); }
+.caseart__part { margin-top: 44px; }
+.caseart__part h3 { padding-bottom: 12px; margin-bottom: 18px; border-bottom: 2px solid var(--navy); font-size: 20px; font-weight: 800; color: var(--navy); }
+.caseart__text p { margin: 0 0 14px; font-size: 17px; line-height: 1.85; color: var(--ink, #1d1d20); word-break: keep-all; }
+.caseart__src { margin-top: 52px; padding: 26px 28px; background: var(--navy-soft); border-radius: 14px; font-size: var(--fs-body); line-height: 1.8; color: var(--navy); }
+.caseart__src .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
