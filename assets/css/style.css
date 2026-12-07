@@ -3778,3 +3778,8 @@ body.has-rchat .quick { bottom: auto; }
 .caseart__text p { margin: 0 0 14px; font-size: 17px; line-height: 1.85; color: var(--ink, #1d1d20); word-break: keep-all; }
 .caseart__src { margin-top: 52px; padding: 26px 28px; background: var(--navy-soft); border-radius: 14px; font-size: var(--fs-body); line-height: 1.8; color: var(--navy); }
 .caseart__src .acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+
+/* v186 판례 요지 기사 — 변호사 승인 해설 칸 */
+.caseart__note { padding: 26px 28px 20px; border: 1px solid var(--line); border-left: 4px solid var(--navy); border-radius: 12px; background: var(--white); }
+.caseart__note h3 { border-bottom: 0; padding-bottom: 0; }
+.caseart__by { margin-top: 6px; font-size: var(--fs-body); font-weight: 700; color: var(--navy); }

@@ -22,6 +22,17 @@ OUTDIR = os.path.join(BASE, "cases")
 PER_ISSUE = 2
 PRIOR = ["하자소송", "재건축·재개발", "단체등기"]
 PARTS = ["판시사항", "판결요지", "참조조문", "참조판례"]
+COMMENTARY = os.path.join(BASE, "data", "commentary")   # 변호사가 메일로 승인한 해설 (<판례일련번호>.json)
+
+
+def load_commentary(seq):
+    """{reviewer, approvedAt, paragraphs[]} — 승인된 것만 이 폴더에 들어온다(Apps Script)."""
+    try:
+        with open(os.path.join(COMMENTARY, "%s.json" % seq), encoding="utf-8") as f:
+            c = json.load(f)
+        return c if c.get("paragraphs") else None
+    except FileNotFoundError:
+        return None
 
 
 def fetch(url, tries=3):
@@ -67,8 +78,16 @@ def esc(s):
     return H.escape(s, quote=True)
 
 
-def body_html(item, sec, title):
-    blocks = []
+def commentary_html(c):
+    ps = "".join("<p>%s</p>" % esc(p) for p in c["paragraphs"])
+    return ('<section class="caseart__part caseart__note" data-commentary>'
+            '<h3>제이엘 해설</h3><div class="caseart__text">%s</div>'
+            '<p class="caseart__by">검토 %s 변호사 · %s</p></section>') % (
+        ps, esc(c.get("reviewer", "")), esc(c.get("approvedAt", "")))
+
+
+def body_html(item, sec, title, c=None):
+    blocks = [commentary_html(c)] if c else []
     for name in PARTS:
         if name in sec:
             ps = "".join("<p>%s</p>" % esc(p) for p in sec[name])
@@ -99,7 +118,7 @@ def body_html(item, sec, title):
          esc(title), esc(item["title"]), "\n      ".join(blocks), esc(item["link"]))
 
 
-def render(template, item, sec):
+def render(template, item, sec, c=None):
     title = headline(sec["판시사항"])
     desc = (sec.get("판결요지") or sec["판시사항"])[0]
     desc = re.sub(r"^\[\d+\]\s*", "", desc)
@@ -113,7 +132,7 @@ def render(template, item, sec):
                      "%s %s — %s" % (item["court"], item["caseNo"], desc)),
                  doc, count=1)
     cta = re.search(r'\s*<section class="section cta">.*?</section>', doc, re.S)
-    main = "<main>\n" + body_html(item, sec, title) + (cta.group(0) if cta else "") + "\n</main>"
+    main = "<main>\n" + body_html(item, sec, title, c) + (cta.group(0) if cta else "") + "\n</main>"
     doc = re.sub(r"<main>.*?</main>", lambda _: main, doc, count=1, flags=re.S)
     doc = re.sub(r'[ \t]*<script src="assets/js/(?:magazine|brief)\.js[^"]*" defer></script>\r?\n?', "", doc)
     # 한 단계 아래 폴더 — 사이트 안 상대경로 앞에 ../
@@ -155,7 +174,7 @@ def main():
                 continue
             rel = "cases/case-%s.html" % seq.group(1)
             with io.open(os.path.join(BASE, rel), "w", encoding="utf-8", newline="\n") as f:
-                f.write(render(template, item, sec))
+                f.write(render(template, item, sec, load_commentary(seq.group(1))))
             item["article"] = rel
             took += 1
             made += 1
@@ -164,6 +183,34 @@ def main():
     with open(BRIEFS, "w", encoding="utf-8") as f:
         json.dump(briefs, f, ensure_ascii=False, indent=2)
     print("판례 요지 기사 %d건 게시" % made)
+    return 0
+
+
+def refresh():
+    """승인된 해설이 들어왔는데 기사에 아직 없으면 그 기사만 다시 만든다."""
+    with open(BRIEFS, encoding="utf-8") as f:
+        briefs = json.load(f)
+    with io.open(TEMPLATE, encoding="utf-8") as f:
+        template = f.read()
+    n = 0
+    for issue in briefs.get("issues", []):
+        for item in issue["items"]:
+            rel = item.get("article")
+            if not rel:
+                continue
+            seq = re.search(r"precSeq=(\d+)", item["link"]).group(1)
+            c = load_commentary(seq)
+            path = os.path.join(BASE, rel)
+            if not c or (os.path.exists(path) and "data-commentary" in io.open(path, encoding="utf-8").read()):
+                continue
+            sec = sections(fetch(item["link"]))
+            if "판시사항" not in sec:
+                continue
+            with io.open(path, "w", encoding="utf-8", newline="\n") as f:
+                f.write(render(template, item, sec, c))
+            n += 1
+            print("  [note] %s 해설 반영 → %s" % (item["caseNo"], rel))
+    print("해설 반영 %d건" % n)
     return 0
 
 
@@ -182,6 +229,9 @@ def _selftest():
     it = {"category": "단체등기", "court": "대법원", "caseNo": "2025다1", "date": "2026.09.03",
           "title": "손해배상(기)", "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=1"}
     d = render(tpl, it, s)
+    assert "data-commentary" not in d
+    d2 = render(tpl, it, s, {"reviewer": "하혜용", "approvedAt": "2026.12.08", "paragraphs": ["해설 <b>"]})
+    assert "제이엘 해설" in d2 and "해설 &lt;b&gt;" in d2 and "검토 하혜용 변호사" in d2
     assert 'href="../assets/a.css"' in d and 'href="../index.html"' in d and "SEO:AUTO" not in d
     assert "old" not in d and 'class="section cta"' in d and "brief.js" not in d
     assert 'href="https://www.law.go.kr' in d and "<title>갑의 요건 및 범위 | 판례 요지" in d
@@ -192,4 +242,4 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv:
         _selftest()
         sys.exit(0)
-    sys.exit(main())
+    sys.exit(refresh() if "--refresh" in sys.argv else main())
