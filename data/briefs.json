@@ -1,285 +1,6 @@
 {
-  "updatedAt": "2026.12.07",
+  "updatedAt": "2026.12.04",
   "issues": [
-    {
-      "no": 2,
-      "date": "2026.12.07",
-      "summary": "하자소송 11건 · 재건축·재개발 8건 · 단체등기 4건 · 민사·형사 5건 · 기업법무 6건",
-      "items": [
-        {
-          "category": "하자소송",
-          "title": "하자보수보증금등",
-          "court": "대법원",
-          "caseNo": "2025다218322",
-          "date": "2026.01.29",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616543"
-        },
-        {
-          "category": "하자소송",
-          "title": "하자보수비등",
-          "court": "대법원",
-          "caseNo": "2025다213134",
-          "date": "2025.12.04",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613261"
-        },
-        {
-          "category": "하자소송",
-          "title": "방화문성능불량하자등에따른손해배상",
-          "court": "대법원",
-          "caseNo": "2025다211105",
-          "date": "2025.10.16",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612843"
-        },
-        {
-          "category": "하자소송",
-          "title": "구상금",
-          "court": "대법원",
-          "caseNo": "2025다211196",
-          "date": "2025.09.04",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615659"
-        },
-        {
-          "category": "하자소송",
-          "title": "하자보수보증금등",
-          "court": "서울고등법원",
-          "caseNo": "2023나2013051",
-          "date": "2025.08.28",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=617233"
-        },
-        {
-          "category": "하자소송",
-          "title": "하자판정처분취소청구의소",
-          "court": "서울행정법원",
-          "caseNo": "2024구합53482",
-          "date": "2025.07.24",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=608555"
-        },
-        {
-          "category": "하자소송",
-          "title": "구상금",
-          "court": "대법원",
-          "caseNo": "2024다284289",
-          "date": "2024.12.24",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=609379"
-        },
-        {
-          "category": "하자소송",
-          "title": "손해배상(기)",
-          "court": "서울중앙지방법원",
-          "caseNo": "2021가합511923",
-          "date": "2024.06.27",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625345"
-        },
-        {
-          "category": "하자소송",
-          "title": "하자보수보증금등",
-          "court": "서울고등법원",
-          "caseNo": "2014나55927",
-          "date": "2015.05.01",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207554"
-        },
-        {
-          "category": "하자소송",
-          "title": "손해배상(기)",
-          "court": "대법원",
-          "caseNo": "2012다93619",
-          "date": "2014.10.15",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193194"
-        },
-        {
-          "category": "하자소송",
-          "title": "성공보수금",
-          "court": "부산고등법원",
-          "caseNo": "2013나8601",
-          "date": "2014.03.25",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173215"
-        },
-        {
-          "category": "재건축·재개발",
-          "title": "개인정보보호법위반",
-          "court": "대법원",
-          "caseNo": "2024도17852",
-          "date": "2026.07.16",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624225"
-        },
-        {
-          "category": "재건축·재개발",
-          "title": "유언효력확인청구의소",
-          "court": "대법원",
-          "caseNo": "2024다260146",
-          "date": "2026.06.24",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=623011"
-        },
-        {
-          "category": "재건축·재개발",
-          "title": "매매잔금등청구의소",
-          "court": "대법원",
-          "caseNo": "2025다213488",
-          "date": "2026.04.30",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=620411"
-        },
-        {
-          "category": "재건축·재개발",
-          "title": "부당이득금[주택재개발정비사업조합이 정비사업구역 내 부동산의 소유자가 수용재결 및 손실보상금 등 공탁 후에도 부동산의 인도를 지체하자, 위 소유자를 상대로 부동산 불법점유를 이유로 한 차임 상당의 손해배상과 정비사업 지연을 이유로 한 추가 금융비용 상당의 손해배상을 구한 사건]",
-          "court": "대법원",
-          "caseNo": "2025다217883",
-          "date": "2026.03.12",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618533"
-        },
-        {
-          "category": "재건축·재개발",
-          "title": "납입금반환청구의소",
-          "court": "대법원",
-          "caseNo": "2025다213608",
-          "date": "2026.01.08",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615953"
-        },
-        {
-          "category": "재건축·재개발",
-          "title": "관리처분계획취소",
-          "court": "대법원",
-          "caseNo": "2022두59844",
-          "date": "2025.12.11",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619425"
-        },
-        {
-          "category": "재건축·재개발",
-          "title": "소유권이전등기·매매대금",
-          "court": "대법원",
-          "caseNo": "2022다290327",
-          "date": "2023.11.02",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237919"
-        },
-        {
-          "category": "재건축·재개발",
-          "title": "관리처분계획인가일부취소등",
-          "court": "서울고등법원",
-          "caseNo": "2022누49313",
-          "date": "2023.07.13",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237569"
-        },
-        {
-          "category": "단체등기",
-          "title": "부당이득금[부동산 양도행위가 사해행위 취소 및 원상회복 판결에 따라 취소 및 원상회복된 후 그 부동산에 관한 강제경매절차가 개시되었고, 강제경매절차 종료 전에 채무자 사망에 따른 상속재산에 대한 파산절차가 개시되어 파산관재인의 요청으로 경매절차가 속행된 경우, 그 부동산의 환가대금이 파산재단에 속하는 재산인지 및 사해행위 이후 부동산 양도소득세를 부과한 대한민국이 채권자로서 파산재단에 속한 재산에 대하여 파산절차에 따른 권리를 행사할 수 있는지 여부가 문제 된 사건]",
-          "court": "대법원",
-          "caseNo": "2025다210073",
-          "date": "2026.05.20",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622255"
-        },
-        {
-          "category": "단체등기",
-          "title": "부당이득금반환",
-          "court": "대법원",
-          "caseNo": "2025다220178",
-          "date": "2026.04.30",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=620455"
-        },
-        {
-          "category": "단체등기",
-          "title": "대지권이전등기절차이행",
-          "court": "대법원",
-          "caseNo": "2022다270613",
-          "date": "2023.09.21",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240301"
-        },
-        {
-          "category": "단체등기",
-          "title": "근저당권말소[원고가 사인증여를 하면서 사인증여 대상인 부동산에 관하여 근저당권설정등기를 마쳐주었는데 이후 사인증여를 철회하면서 위 근저당권설정등기의 말소를 구한 사건]",
-          "court": "대법원",
-          "caseNo": "2017다245330",
-          "date": "2022.07.28",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=227689"
-        },
-        {
-          "category": "민사·형사",
-          "title": "특수공무집행방해, 허위공문서작성, 허위작성공문서행사, 대통령기록물관리에관한법률위반, 공용서류손상, 직권남용권리행사방해, 대통령등의경호에관한법률위반교사, 범인도피교사",
-          "court": "서울고등법원",
-          "caseNo": "2026노212",
-          "date": "2026.04.29",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624065"
-        },
-        {
-          "category": "민사·형사",
-          "title": "특정범죄가중처벌등에관한법률위반(뇌물)·범죄수익은닉의규제및처벌등에관한법률위반·뇌물공여·범죄수익은닉의규제및처벌등에관한법률위반방조·산림기술진흥및관리에관한법률위반·특정경제범죄가중처벌등에관한법률위반(횡령)·업무상횡령",
-          "court": "대구고등법원",
-          "caseNo": "2025노509",
-          "date": "2026.01.14",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624105"
-        },
-        {
-          "category": "민사·형사",
-          "title": "특정범죄가중처벌등에관한법률위반(조세)(피고인2,3,4에대하여일부인정된죄명:조세범처벌법위반방조)·특정범죄가중처벌등에관한법률위반(허위세금계산서교부등)·특정경제범죄가중처벌등에관한법률위반(횡령)·업무상횡령·업무상배임·조세범처벌법위반",
-          "court": "대법원",
-          "caseNo": "2025도13674",
-          "date": "2026.01.08",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616025"
-        },
-        {
-          "category": "민사·형사",
-          "title": "사기·업무상배임·민간임대주택에관한특별법위반·사문서위조·위조사문서행사·공인중개사법위반·자격모용사문서작성·자격모용작성사문서행사·횡령·사기방조",
-          "court": "대법원",
-          "caseNo": "2025도4777",
-          "date": "2025.12.11",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621921"
-        },
-        {
-          "category": "민사·형사",
-          "title": "공무상표시무효",
-          "court": "대법원",
-          "caseNo": "2024도6213",
-          "date": "2025.12.04",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613165"
-        },
-        {
-          "category": "기업법무",
-          "title": "공사대금",
-          "court": "대법원",
-          "caseNo": "2025다215725",
-          "date": "2026.07.09",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=623711"
-        },
-        {
-          "category": "기업법무",
-          "title": "공사대금",
-          "court": "대법원",
-          "caseNo": "2026다201517",
-          "date": "2026.06.05",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=623067"
-        },
-        {
-          "category": "기업법무",
-          "title": "산업기술의유출방지및보호에관한법률위반·부정경쟁방지및영업비밀보호에관한법률위반(영업비밀누설등)·업무상배임·부정경쟁방지및영업비밀보호에관한법률위반(영업비밀국외누설등)",
-          "court": "대법원",
-          "caseNo": "2025도15967",
-          "date": "2026.05.14",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625219"
-        },
-        {
-          "category": "기업법무",
-          "title": "주주총회결의무효부존재확인등의소[해임된 이사들이 해임된 이사 내지 주주로서 자신들을 해임한 주주총회결의의 부존재 내지 무효 확인을 구하는 사건]",
-          "court": "대법원",
-          "caseNo": "2024다321829",
-          "date": "2026.05.08",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621989"
-        },
-        {
-          "category": "기업법무",
-          "title": "산업기술의유출방지및보호에관한법률위반·부정경쟁방지및영업비밀보호에관한법률위반(영업비밀국외누설등)·업무상배임·부정경쟁방지및영업비밀보호에관한법률위반",
-          "court": "대법원",
-          "caseNo": "2025도21522",
-          "date": "2026.04.30",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=620417"
-        },
-        {
-          "category": "기업법무",
-          "title": "회사에관한소송[이사 보수에 관한 주주총회 결의 시에 주주 겸 이사인 자가 상법 제368조 제3항의 특별이해관계인으로서 의결권이 제한되는지 여부가 문제 된 사건]",
-          "court": "대법원",
-          "caseNo": "2025다219931",
-          "date": "2026.04.02",
-          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618705"
-        }
-      ]
-    },
     {
       "no": 1,
       "date": "2026.12.04",
@@ -351,5 +72,49 @@
         }
       ]
     }
+  ],
+  "seen": [
+    "2012다93619",
+    "2013나8601",
+    "2014나55927",
+    "2017다245330",
+    "2021가합511923",
+    "2022가합58532",
+    "2022누49313",
+    "2022다270613",
+    "2022다290327",
+    "2022두59844",
+    "2023나2013051",
+    "2024가합21963",
+    "2024구합53482",
+    "2024다260146",
+    "2024다284289",
+    "2024다297384",
+    "2024다321829",
+    "2024도17852",
+    "2024도6213",
+    "2025노509",
+    "2025다210073",
+    "2025다211105",
+    "2025다211196",
+    "2025다212572",
+    "2025다213134",
+    "2025다213488",
+    "2025다213608",
+    "2025다215725",
+    "2025다217842",
+    "2025다217883",
+    "2025다218322",
+    "2025다219931",
+    "2025다220178",
+    "2025도13674",
+    "2025도15967",
+    "2025도21522",
+    "2025도4777",
+    "2026노212",
+    "2026다200657",
+    "2026다201517",
+    "2026다202915",
+    "2026다203203"
   ]
 }

@@ -28,7 +28,8 @@ def build(feed, prev, today):
     issues = prev.get("issues", [])
     if issues and issues[0]["date"] == today:
         return prev, False                       # 오늘 이미 발행
-    done = {p["caseNo"] for i in issues for p in i["items"]}
+    # seen: 발행 때 피드에 있던 판결 전부(첫 호에 다 못 실은 옛 판결이 다음 호로 넘어가지 않게)
+    done = set(prev.get("seen", [])) | {p["caseNo"] for i in issues for p in i["items"]}
     precs = [p for p in feed.get("items", []) if p.get("type") == "prec"]
     new = [p for p in precs if p["meta"]["caseNo"] not in done]
     new.sort(key=lambda p: p.get("date", ""), reverse=True)
@@ -55,7 +56,8 @@ def build(feed, prev, today):
         "summary": " · ".join("%s %d건" % (c, count[c]) for c in sorted(count, key=rank)),
         "items": items,
     }
-    return {"updatedAt": today, "issues": ([issue] + issues)[:KEEP]}, True
+    seen = sorted(done | {p["meta"]["caseNo"] for p in precs})
+    return {"updatedAt": today, "seen": seen, "issues": ([issue] + issues)[:KEEP]}, True
 
 
 def main():
@@ -95,6 +97,13 @@ def _selftest():
     d, made = build(feed, a, "2026.12.14")
     assert made and d["issues"][0]["no"] == 2
     assert [x["caseNo"] for x in d["issues"][0]["items"]] == ["2026다3"]
+    # 첫 호에 못 실은 옛 판결은 다음 호로 넘어가지 않는다
+    many = {"items": [p("2025다%d" % k, "2025.01.%02d" % (k + 1)) for k in range(12)]}
+    e, _ = build(many, {"issues": []}, "2026.12.07")
+    assert len(e["issues"][0]["items"]) == FIRST_MAX
+    many["items"].append(p("2026다9", "2026.10.01"))
+    f, made = build(many, e, "2026.12.14")
+    assert made and [x["caseNo"] for x in f["issues"][0]["items"]] == ["2026다9"]
     print("selftest ok")
 
 
