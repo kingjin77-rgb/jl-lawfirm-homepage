@@ -1,12 +1,26 @@
 {
-  "generatedAt": "2026-12-08 16:01",
+  "generatedAt": "2026-12-09 14:21",
   "source": "법제처 국가법령정보 공동활용 (law.go.kr)",
   "counts": {
     "law": 12,
-    "prec": 42,
-    "total": 54
+    "prec": 43,
+    "total": 55
   },
   "items": [
+    {
+      "type": "prec",
+      "category": "기업법무",
+      "title": "부정경쟁방지및영업비밀보호에관한법률위반(영업비밀국외누설등)·업무상배임·부정경쟁방지및영업비밀보호에관한법률위반",
+      "summary": "대법원 · 2026도7031 · 판결",
+      "date": "2026.10.08",
+      "meta": {
+        "caseNo": "2026도7031",
+        "court": "대법원",
+        "keyword": "업무상배임"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=626255",
+      "no": 55
+    },
     {
       "type": "prec",
       "category": "민사·형사",
