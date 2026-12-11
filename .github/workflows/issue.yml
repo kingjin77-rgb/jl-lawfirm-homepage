@@ -1,0 +1,39 @@
+name: THE ASSET 월간호 게시
+
+# 검토 변호사가 메일에서 [게시]를 누르거나 3일 동안 응답이 없으면
+# Apps Script 가 data/issue-ok/<호수>.json 을 이 저장소에 올린다.
+# 그 호의 검색 제외를 풀고 매거진 최신호로 올린다.
+
+on:
+  push:
+    branches: [main]
+    paths: ['data/issue-ok/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 월간호 게시
+        run: |
+          python tools/make_monthly_issue.py --publish
+          python tools/seo.py
+          python tools/check.py
+      - name: 변경분 커밋
+        run: |
+          if [ -z "$(git status --porcelain -- data magazine sitemap.xml)" ]; then
+            echo "변경 없음"
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data magazine sitemap.xml
+          git commit -m "THE ASSET 월간호 게시 ($(TZ=Asia/Seoul date +%Y-%m-%d))"
+          git pull --rebase origin main && git push

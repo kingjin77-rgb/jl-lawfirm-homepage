@@ -3789,3 +3789,16 @@ body.has-rchat .quick { bottom: auto; }
 /* 띄어쓰기 없는 긴 죄명이 카드를 늘려 모바일 화면이 옆으로 밀리던 것 */
 .lawnew > li { min-width: 0; }
 .lawnew__title { overflow-wrap: anywhere; }
+
+/* 새 로고는 가는 획·넓은 자간이라 크게 써야 읽힌다 */
+@media (min-width: 768px) { .header .logo__img { height: 40px; } .footer__logoimg { height: 56px; } }
+@media (min-width: 1280px) { .header .logo__img { height: 44px; } }
+
+/* THE ASSET 월간 자동호 */
+.mi-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.mi-list a { display: grid; gap: 6px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); color: inherit; transition: border-color .2s; }
+.mi-list a:hover { border-color: var(--navy); }
+.mi-list b { font-size: var(--fs-body); line-height: 1.5; overflow-wrap: anywhere; }
+.mi-list span:last-child { color: var(--gray-500); font-size: 15px; }
+.mi-note { padding: 22px 24px; border-left: 4px solid var(--navy); border-radius: 12px; background: var(--gray-50); margin-bottom: 12px; }
+.mi-k { font-weight: 800; color: var(--navy); margin-bottom: 8px; }

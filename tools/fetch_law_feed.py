@@ -175,7 +175,7 @@ def collect_laws(oc):
     return out
 
 
-def collect_precedents(oc, per_query=3, pool=20):
+def collect_precedents(oc, per_query=5, pool=20):
     out = []
     seen = set()
     dropped = {"형식": 0, "분야": 0}
@@ -360,7 +360,18 @@ def main():
         print("원문 링크 형식 불량 %d건 — 기존 파일 보존, 갱신 생략." % len(bad), file=sys.stderr)
         return 1
 
-    items.sort(key=lambda x: x.get("sortKey") or "", reverse=True)
+    # 등록일 — 이 사이트에 처음 실린 날. 지난 파일에 있던 항목은 그 날짜를 그대로 둔다.
+    try:
+        with open(args.out, encoding="utf-8") as f:
+            seen = {(i.get("type"), i.get("link")): i.get("added")
+                    for i in json.load(f).get("items", []) if i.get("added")}
+    except Exception:
+        seen = {}
+    today = datetime.now(KST).strftime("%Y.%m.%d")
+    for it in items:
+        it["added"] = seen.get((it["type"], it["link"])) or today
+    # 새로 실린 것이 위로, 같은 날 실린 것끼리는 선고·시행일 순
+    items.sort(key=lambda x: (x["added"], x.get("sortKey") or ""), reverse=True)
     for i, it in enumerate(items):
         it["no"] = len(items) - i
         it.pop("sortKey", None)

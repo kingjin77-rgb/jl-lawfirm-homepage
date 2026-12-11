@@ -32,17 +32,18 @@ jobs:
       - name: 판례 요지 기사 게시
         run: |
           python tools/make_case_articles.py
+          python tools/make_monthly_issue.py
           python tools/seo.py
           python tools/check.py
 
       - name: 변경분 커밋
         run: |
-          if git diff --quiet -- data/law-feed.json data/briefs.json && [ -z "$(git ls-files --others --exclude-standard data cases)" ]; then
+          if [ -z "$(git status --porcelain -- data cases magazine assets/img/magazine)" ]; then
             echo "변경 없음 — 커밋 생략"
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data cases sitemap.xml
+          git add -A data cases magazine assets/img/magazine sitemap.xml
           git commit -m "법률정보 피드 자동 갱신 ($(TZ=Asia/Seoul date +%Y-%m-%d))"
           git pull --rebase origin main && git push

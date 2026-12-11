@@ -67,9 +67,10 @@
             '<span class="board-cate">' + esc(kind) + ' · ' + esc(it.category) + '</span>' +
             '<span class="board-tit">' +
               '<strong>' + esc(it.title) + '</strong>' +
-              '<p>' + esc(it.summary) + '</p>' +
+              '<p>' + esc(it.summary) + (it.date && String(it.summary || '').indexOf(it.date) < 0 ? ' · ' + esc(it.date) : '') + '</p>' +
             '</span>' +
-            '<span class="board-date">' + esc(it.date) + '</span>' +
+            // 등록일 — 이 사이트에 실린 날. 없으면 선고·시행일
+            '<span class="board-date">' + (it.added ? '<small>등록</small> ' + esc(it.added) : esc(it.date)) + '</span>' +
             '<span class="board-go">→</span>' +
           '</a>' +
         '</article>';

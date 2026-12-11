@@ -23,16 +23,17 @@ jobs:
       - name: 기사에 해설 반영
         run: |
           python tools/make_case_articles.py --refresh
+          python tools/make_monthly_issue.py   # 승인 대기 중인 월간호 초안에 새 해설을 넣는다
           python tools/seo.py
           python tools/check.py
       - name: 변경분 커밋
         run: |
-          if git diff --quiet -- cases sitemap.xml; then
+          if [ -z "$(git status --porcelain -- cases data magazine assets/img/magazine sitemap.xml)" ]; then
             echo "변경 없음"
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A cases sitemap.xml
+          git add -A cases data magazine assets/img/magazine sitemap.xml
           git commit -m "판례 해설 반영 ($(TZ=Asia/Seoul date +%Y-%m-%d))"
           git pull --rebase origin main && git push
