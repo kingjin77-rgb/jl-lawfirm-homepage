@@ -3821,8 +3821,10 @@ body.has-rchat .quick { bottom: auto; }
 .magcover__no { font-size: 18px; font-weight: 800; color: var(--gold-hi); margin-top: 6px; }
 .magcover__m { font-size: 15px; font-weight: 600; color: var(--text-d2); }
 
-/* v194 한글 법인명 두 줄 로고(명조, 원본 영문 서체에 맞춤) — 크게 */
-.header .logo__img { height: 46px; }
-.footer__logoimg { height: 72px; }
-@media (min-width: 768px) { .header .logo__img { height: 60px; } .footer__logoimg { height: 88px; } }
-@media (min-width: 1280px) { .header .logo__img { height: 68px; } }
+/* v195 로고는 원본 영문 그대로, 크게. 법인명은 첫 화면 제목 위에 */
+.header .logo__img { height: 24px; }
+.footer__logoimg { height: 48px; }
+@media (min-width: 768px) { .header .logo__img { height: 44px; } .footer__logoimg { height: 64px; } }
+@media (min-width: 1280px) { .header .logo__img { height: 50px; } }
+.hero__firm { display: flex; align-items: center; gap: 14px; margin: 0 0 20px; font-size: clamp(20px, 2vw, 28px); font-weight: 800; color: var(--white); letter-spacing: -.01em; }
+.hero__firm::before { content: ""; width: 36px; height: 2px; background: var(--gold-hi); }
