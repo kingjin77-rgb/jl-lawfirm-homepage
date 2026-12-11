@@ -3783,3 +3783,9 @@ body.has-rchat .quick { bottom: auto; }
 .caseart__note { padding: 26px 28px 20px; border: 1px solid var(--line); border-left: 4px solid var(--navy); border-radius: 12px; background: var(--white); }
 .caseart__note h3 { border-bottom: 0; padding-bottom: 0; }
 .caseart__by { margin-top: 6px; font-size: var(--fs-body); font-weight: 700; color: var(--navy); }
+
+/* v188 새 로고는 가로로 길다 — 좁은 화면에서 버튼·메뉴를 밀어내지 않게 */
+@media (max-width: 767px) { .header .logo__img { height: 22px; } .header__util { margin-right: 0; } }
+/* 띄어쓰기 없는 긴 죄명이 카드를 늘려 모바일 화면이 옆으로 밀리던 것 */
+.lawnew > li { min-width: 0; }
+.lawnew__title { overflow-wrap: anywhere; }
