@@ -3830,3 +3830,18 @@ body.has-rchat .quick { bottom: auto; }
 .header__tel, .header__tel * { white-space: nowrap; }
 .hero__firm { display: flex; align-items: center; gap: 14px; margin: 0 0 20px; font-size: clamp(20px, 2vw, 28px); font-weight: 800; color: var(--white); letter-spacing: -.01em; }
 .hero__firm::before { content: ""; width: 36px; height: 2px; background: var(--gold-hi); }
+
+/* 홈 머리글 로고 — 원본 로고 금색판, 크게, 빛이 스치는 반짝임 (다른 페이지는 기본 로고) */
+.logo__gold { display: none; }
+.home .header .logo__img, .home .header:not(.is-scrolled):not(.has-drop) .logo__img--white, body.nav-open.home .header .logo__img--white { display: none !important; }
+.home .header .logo { filter: drop-shadow(0 2px 8px rgba(0, 0, 0, .45)); }
+.home .header .logo__gold { display: block; height: 74px; aspect-ratio: 145 / 108;
+  background: linear-gradient(105deg, #b8925a 0%, #dcbc84 26%, #fff6e0 42%, #e8cc95 50%, #c29e64 68%, #e2c48c 100%);
+  background-size: 260% 100%; background-position: 100% 0;
+  -webkit-mask: url(../img/logo-stack-white.svg) no-repeat center / contain; mask: url(../img/logo-stack-white.svg) no-repeat center / contain;
+  animation: jlShine 6s ease-in-out infinite; }
+.home .header.is-scrolled .logo, .home .header.has-drop .logo { filter: none; }
+.home .header.is-scrolled .logo__gold, .home .header.has-drop .logo__gold { background-image: linear-gradient(105deg, #8a6a3c 0%, #b08c55 26%, #f3dfae 42%, #c9a46a 50%, #9b7845 68%, #b8945e 100%); }
+@keyframes jlShine { 0%, 15% { background-position: 100% 0; } 65%, 100% { background-position: 0% 0; } }
+@media (prefers-reduced-motion: reduce) { .home .header .logo__gold { animation: none; background-position: 50% 0; } }
+@media (max-width: 767px) { .home .header .logo__gold { height: 58px; } }
