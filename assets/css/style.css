@@ -3845,3 +3845,16 @@ body.has-rchat .quick { bottom: auto; }
 @keyframes jlShine { 0%, 15% { background-position: 100% 0; } 65%, 100% { background-position: 0% 0; } }
 @media (prefers-reduced-motion: reduce) { .home .header .logo__gold { animation: none; background-position: 50% 0; } }
 @media (max-width: 767px) { .home .header .logo__gold { height: 58px; } }
+/* 홈 맨 위(영상 위)에서만 로고를 최대로 — 머리글 아래로 내려와도 투명이라 가리지 않음. 스크롤하면 줄어든다 */
+.home .header .logo { transition: transform .35s var(--ease); }
+.home .header .logo__gold { transition: height .35s var(--ease); }
+.home .header:not(.is-scrolled):not(.has-drop) .logo { transform: translateY(25px); }
+.home .header:not(.is-scrolled):not(.has-drop) .logo__gold { height: 118px; }
+.home .header.is-scrolled .logo__gold, .home .header.has-drop .logo__gold { height: 66px; }
+@media (max-width: 767px) {
+  .home .header:not(.is-scrolled):not(.has-drop) .logo { transform: translateY(18px); }
+  .home .header:not(.is-scrolled):not(.has-drop) .logo__gold { height: 88px; }
+  .home .header.is-scrolled .logo__gold, .home .header.has-drop .logo__gold { height: 54px; }
+}
+body.nav-open.home .header .logo { transform: none; }
+body.nav-open.home .header .logo__gold { height: 54px !important; }
