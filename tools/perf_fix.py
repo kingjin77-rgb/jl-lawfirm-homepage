@@ -21,7 +21,7 @@ from PIL import Image
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 첫 화면에 바로 보이는 것들 — 지연로딩을 붙이면 안 된다
-EAGER = ('logo.png', 'logo-white.png', 'hero-poster.jpg')
+EAGER = ('logo.png', 'logo-white.png', 'logo-stack-white.svg', 'logo-stack-navy.svg', 'hero-poster.jpg')
 
 _size_cache = {}
 

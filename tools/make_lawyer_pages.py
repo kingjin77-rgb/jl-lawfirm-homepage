@@ -173,7 +173,7 @@ def page_html(L, all_lawyers):
 <header class="header is-sub">
   <div class="container header__inner">
     <a class="logo" href="../index.html">
-      <img class="logo__img logo__img--white" src="../assets/img/logo-white.png" alt="법무법인 제이엘"><img class="logo__img logo__img--color" src="../assets/img/logo.png" alt="">
+      <img class="logo__img logo__img--white" src="../assets/img/logo-stack-white.svg" alt="법무법인 제이엘" width="145" height="108"><img class="logo__img logo__img--color" src="../assets/img/logo-stack-navy.svg" alt="" width="145" height="108">
     </a>
     <nav class="gnb" aria-label="주메뉴">
       <a href="../about.html">법인소개</a>
@@ -262,7 +262,7 @@ def page_html(L, all_lawyers):
   <div class="container">
     <div class="footer__body">
       <div>
-        <p class="footer__logo"><img class="footer__logoimg" src="../assets/img/logo-white.png" alt="법무법인 제이엘"></p>
+        <p class="footer__logo"><img class="footer__logoimg" src="../assets/img/logo-stack-white.svg" alt="법무법인 제이엘" width="145" height="108"></p>
       </div>
       <div class="footer__offices">
         <address>
