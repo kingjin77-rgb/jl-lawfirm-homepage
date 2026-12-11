@@ -3821,13 +3821,12 @@ body.has-rchat .quick { bottom: auto; }
 .magcover__no { font-size: 18px; font-weight: 800; color: var(--gold-hi); margin-top: 6px; }
 .magcover__m { font-size: 15px; font-weight: 600; color: var(--text-d2); }
 
-/* v195 로고는 원본 영문 그대로, 크게. 법인명은 첫 화면 제목 위에 */
-.header .logo__img { height: 24px; }
-.footer__logoimg { height: 48px; }
-@media (min-width: 768px) { .header .logo__img { height: 34px; } .footer__logoimg { height: 64px; } }
-/* PC: 로고가 메뉴를 밀지 않게 — 로고 줄이고 메뉴 글자 키움 */
-@media (min-width: 1280px) { .header .logo__img { height: 34px; } .gnb { --gnb-fs: 16px; gap: 22px; } }
-@media (min-width: 1440px) { .header .logo__img { height: 36px; } .gnb { --gnb-fs: 17px; gap: 30px; } }
+/* v198 로고 = 원본 그대로(JL 마크 아래 LAW FIRM JL, 145:108 벡터) */
+.header .logo__img { height: 50px; }
+.footer__logoimg { height: 96px; }
+@media (min-width: 768px) { .header .logo__img { height: 62px; } .footer__logoimg { height: 112px; } }
+@media (min-width: 1280px) { .gnb { --gnb-fs: 16px; gap: 24px; } }
+@media (min-width: 1440px) { .gnb { --gnb-fs: 17px; gap: 30px; } }
 .header__tel, .header__tel * { white-space: nowrap; }
 .hero__firm { display: flex; align-items: center; gap: 14px; margin: 0 0 20px; font-size: clamp(20px, 2vw, 28px); font-weight: 800; color: var(--white); letter-spacing: -.01em; }
 .hero__firm::before { content: ""; width: 36px; height: 2px; background: var(--gold-hi); }
