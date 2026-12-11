@@ -3824,7 +3824,8 @@ body.has-rchat .quick { bottom: auto; }
 /* v195 로고는 원본 영문 그대로, 크게. 법인명은 첫 화면 제목 위에 */
 .header .logo__img { height: 24px; }
 .footer__logoimg { height: 48px; }
-@media (min-width: 768px) { .header .logo__img { height: 44px; } .footer__logoimg { height: 64px; } }
-@media (min-width: 1280px) { .header .logo__img { height: 50px; } }
+@media (min-width: 768px) { .header .logo__img { height: 34px; } .footer__logoimg { height: 64px; } }
+/* PC: 로고가 메뉴를 밀지 않게 — 로고 줄이고 메뉴 글자 키움 */
+@media (min-width: 1280px) { .header .logo__img { height: 36px; } .gnb { --gnb-fs: 17px; gap: 30px; } }
 .hero__firm { display: flex; align-items: center; gap: 14px; margin: 0 0 20px; font-size: clamp(20px, 2vw, 28px); font-weight: 800; color: var(--white); letter-spacing: -.01em; }
 .hero__firm::before { content: ""; width: 36px; height: 2px; background: var(--gold-hi); }
