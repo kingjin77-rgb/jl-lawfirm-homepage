@@ -3821,8 +3821,8 @@ body.has-rchat .quick { bottom: auto; }
 .magcover__no { font-size: 18px; font-weight: 800; color: var(--gold-hi); margin-top: 6px; }
 .magcover__m { font-size: 15px; font-weight: 600; color: var(--text-d2); }
 
-/* v193 한글 법인명이 들어간 두 줄 로고 — 더 크게 */
-.header .logo__img { height: 40px; }
-.footer__logoimg { height: 64px; }
-@media (min-width: 768px) { .header .logo__img { height: 52px; } .footer__logoimg { height: 80px; } }
-@media (min-width: 1280px) { .header .logo__img { height: 58px; } }
+/* v194 한글 법인명 두 줄 로고(명조, 원본 영문 서체에 맞춤) — 크게 */
+.header .logo__img { height: 46px; }
+.footer__logoimg { height: 72px; }
+@media (min-width: 768px) { .header .logo__img { height: 60px; } .footer__logoimg { height: 88px; } }
+@media (min-width: 1280px) { .header .logo__img { height: 68px; } }
