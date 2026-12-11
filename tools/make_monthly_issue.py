@@ -27,6 +27,9 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = lambda *p: os.path.join(BASE, *p)
 KST = timezone(timedelta(hours=9))
 ORDER = ["하자소송", "재건축·재개발", "단체등기", "민사·형사", "기업법무"]
+# 자동호 표지 — 그 호에 가장 많이 실린 분야의 사진 위에 화면에서 호수를 얹는다(magazine.js, coverTitle)
+COVER = {"하자소송": "defect", "재건축·재개발": "redevelopment", "단체등기": "registry",
+         "민사·형사": "civil-criminal", "기업법무": "corporate"}
 NOINDEX = '<meta name="robots" content="noindex">'
 
 
@@ -151,18 +154,6 @@ def render(template, issue, precs, notes, laws, draft):
     return doc
 
 
-def cover_svg(no, month, lines):
-    t = "".join('<text x="60" y="%d" font-size="30" fill="#c7d5f3">%s</text>' % (700 + 46 * i, esc(s)) for i, s in enumerate(lines[:4]))
-    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 765 1024">'
-            '<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12234a"/>'
-            '<stop offset="1" stop-color="#0a1733"/></linearGradient></defs>'
-            '<rect width="765" height="1024" fill="url(#g)"/>'
-            '<g font-family="Pretendard, \'Malgun Gothic\', sans-serif" font-weight="700">'
-            '<text x="60" y="120" font-size="26" letter-spacing="8" fill="#a9bce8">LAW FIRM JL</text>'
-            '<text x="60" y="260" font-size="120" fill="#ffffff">THE ASSET</text>'
-            '<text x="60" y="350" font-size="44" fill="#ffffff">제%d호 · %s</text>'
-            '<rect x="60" y="400" width="120" height="4" fill="#a9bce8"/>%s</g></svg>') % (no, esc(month), t)
-
 
 def make_draft(today, force=False):
     mag = load(D("data", "magazine.json"), {})
@@ -189,6 +180,7 @@ def make_draft(today, force=False):
         print("지난 호 이후 새 판례·해설 없음 — 발행 안 함")
         return None
     cats = [c for c in ORDER if any(p["category"] == c for p in precs)]
+    top = max(cats, key=lambda c: sum(p["category"] == c for p in precs)) if cats else ""
     stats = [s % n for s, n in (("판례 %d건", len(precs)), ("제이엘 해설 %d건", len(notes)), ("법령 개정 %d건", len(laws))) if n]
     no = draft["no"] if draft else max([i["no"] for i in issues] or [2]) + 1
     issue = {
@@ -196,7 +188,8 @@ def make_draft(today, force=False):
         "label": "ISSUE NO. %02d · 최신호" % no,
         "title": month + "<br>" + " · ".join(stats),
         "desc": "지난 호 이후 새로 공개된 판결을 분야별로 묶고, 검토 변호사 해설과 법령 개정을 함께 실었습니다.",
-        "cover": "assets/img/magazine/issue-%02d-cover.svg" % no,
+        "cover": "assets/img/practice/%s.jpg" % COVER.get(top, "registry"),
+        "coverTitle": True,
         "link": "magazine/issue-%02d.html" % no,
         "tags": (cats or ["판례 브리핑"])[:4],
     }
@@ -205,8 +198,6 @@ def make_draft(today, force=False):
         tpl = f.read()
     with io.open(D(issue["link"]), "w", encoding="utf-8", newline="\n") as f:
         f.write(render(tpl, issue, precs, notes, laws, draft=True))
-    with io.open(D(issue["cover"]), "w", encoding="utf-8", newline="\n") as f:
-        f.write(cover_svg(no, month, stats))
     save(D("data", "issue-draft.json"), issue)
     print("초안 %d호 — 판례 %d · 해설 %d · 법령 %d" % (no, len(precs), len(notes), len(laws)))
     return issue
@@ -224,7 +215,7 @@ def publish():
     mag = load(D("data", "magazine.json"), {})
     if ok.get("skip"):
         # 보류 — 이번 달은 내지 않는다. 그 사이 자료는 다음 달 호에 함께 실린다(since 가 그대로라서)
-        for rel in (draft["link"], draft["cover"], os.path.join("data", "issue-draft.json")):
+        for rel in (draft["link"], os.path.join("data", "issue-draft.json")):
             if os.path.exists(D(rel)):
                 os.remove(D(rel))
         mag["skipped"] = mag.get("skipped", []) + [draft["month"]]

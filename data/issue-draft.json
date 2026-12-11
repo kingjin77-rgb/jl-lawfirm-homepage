@@ -8,7 +8,8 @@
   "label": "ISSUE NO. 03 · 최신호",
   "title": "2026년 12월호<br>판례 9건",
   "desc": "지난 호 이후 새로 공개된 판결을 분야별로 묶고, 검토 변호사 해설과 법령 개정을 함께 실었습니다.",
-  "cover": "assets/img/magazine/issue-03-cover.svg",
+  "cover": "assets/img/practice/civil-criminal.jpg",
+  "coverTitle": true,
   "link": "magazine/issue-03.html",
   "tags": [
     "재건축·재개발",

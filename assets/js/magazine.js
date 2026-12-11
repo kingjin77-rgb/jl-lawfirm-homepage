@@ -8,6 +8,7 @@
   var featureEl = document.querySelector('[data-mag-feature]');
   var contentsEl = document.querySelector('[data-mag-contents]');
   var listEl = document.querySelector('[data-maglist]');
+  var shelfEl = document.querySelector('[data-mag-shelf]');
   if (!featureEl && !listEl) return;
 
   var esc = function (s) {
@@ -23,6 +24,7 @@
     featureEl.innerHTML =
       '<div class="magfeature__thumb">' +
         (issue.cover ? '<img src="' + esc(issue.cover) + '" alt="' + esc(issue.title.replace(/<br\s*\/?>/gi, ' ')) + ' 표지">' : '') +
+        coverTitle(issue) +
       '</div>' +
       '<div class="magfeature__body">' +
         '<p class="magfeature__cat">' + esc(issue.label) + '</p>' +
@@ -37,6 +39,33 @@
             '" target="_blank" rel="noopener">' + esc(issue.no) + '호 전체 보기 &#8594;</a></p>'
           : '') +
       '</div>';
+  }
+
+  // 자동호는 분야 사진을 표지로 쓰고 호수·월을 위에 얹는다
+  function coverTitle(it) {
+    return it.coverTitle
+      ? '<span class="magcover"><span class="magcover__brand">THE ASSET</span>' +
+        '<span class="magcover__no">제' + esc(it.no) + '호</span>' +
+        (it.month ? '<span class="magcover__m">' + esc(it.month) + '</span>' : '') + '</span>'
+      : '';
+  }
+
+  // 잡지사 발행호 목록처럼 표지를 나란히. 날짜를 모르는 호(2호)는 날짜를 비운다
+  function renderShelf(issues) {
+    if (!shelfEl) return;
+    shelfEl.innerHTML = issues.map(function (it, i) {
+      var plain = String(it.title || '').replace(/<br\s*\/?>/gi, ' ');
+      return '<li><a class="magshelf__item" href="' + esc(it.link) + '">' +
+        '<span class="magshelf__cover">' +
+          (it.cover ? '<img src="' + esc(it.cover) + '" alt="THE ASSET 제' + esc(it.no) + '호 표지" loading="lazy">' : '') +
+          coverTitle(it) +
+          (i === 0 ? '<span class="magshelf__new">최신호</span>' : '') +
+        '</span>' +
+        '<b>제' + esc(it.no) + '호' + (it.month ? ' · ' + esc(it.month) : '') + '</b>' +
+        '<span class="magshelf__t">' + esc(plain) + '</span>' +
+        (it.date ? '<span class="magshelf__d">' + esc(it.date) + ' 발행</span>' : '') +
+      '</a></li>';
+    }).join('');
   }
 
   function renderContents(issue) {
@@ -99,6 +128,7 @@
       var latest = (d.issues || [])[0];
       renderFeature(latest);
       renderContents(latest);
+      renderShelf(d.issues || []);
       renderReports(d.reports);
     })
     .catch(function (err) {
