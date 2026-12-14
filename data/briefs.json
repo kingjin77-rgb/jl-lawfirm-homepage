@@ -1,51 +1,250 @@
 {
-  "updatedAt": "2026.12.09",
+  "updatedAt": "2026.12.14",
   "seen": [
+    "2010다108234",
     "2012다93619",
     "2013나8601",
     "2014나55927",
     "2017다245330",
+    "2019가합591124",
+    "2020나2027066",
+    "2020다278170",
+    "2020다286638",
+    "2020도17272",
     "2021가합511923",
     "2022가합58532",
+    "2022누34502",
     "2022누49313",
     "2022다270613",
     "2022다290327",
     "2022두59844",
     "2023나2013051",
+    "2023두54914",
     "2024가합21963",
     "2024구합53482",
+    "2024다225242",
     "2024다260146",
     "2024다284289",
     "2024다297384",
     "2024다321829",
+    "2024도11353",
     "2024도17852",
+    "2024도20898",
     "2024도6213",
+    "2024도9475",
     "2025노509",
+    "2025다202543",
+    "2025다207883",
     "2025다210073",
+    "2025다210805",
+    "2025다210806",
     "2025다211105",
     "2025다211196",
     "2025다212572",
     "2025다213134",
     "2025다213488",
     "2025다213608",
+    "2025다214441",
     "2025다215725",
+    "2025다217707",
     "2025다217842",
     "2025다217883",
     "2025다218322",
     "2025다219931",
+    "2025다220034",
     "2025다220178",
     "2025도13674",
     "2025도15967",
     "2025도21522",
     "2025도4777",
+    "2025두31007",
     "2026노212",
     "2026다200657",
     "2026다201517",
+    "2026다201978",
     "2026다202915",
     "2026다203203",
     "2026도7031"
   ],
   "issues": [
+    {
+      "no": 3,
+      "date": "2026.12.14",
+      "summary": "하자소송 4건 · 재건축·재개발 4건 · 단체등기 7건 · 민사·형사 3건 · 기업법무 3건",
+      "items": [
+        {
+          "category": "하자소송",
+          "title": "손해배상(건)",
+          "court": "대법원",
+          "caseNo": "2025다202543",
+          "date": "2025.05.15",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613107",
+          "article": "cases/case-613107.html"
+        },
+        {
+          "category": "하자소송",
+          "title": "하자보수비등",
+          "court": "서울고등법원",
+          "caseNo": "2020나2027066",
+          "date": "2025.05.01",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614471"
+        },
+        {
+          "category": "하자소송",
+          "title": "하자보수보증금등",
+          "court": "서울중앙지방법원",
+          "caseNo": "2019가합591124",
+          "date": "2023.02.07",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=617231"
+        },
+        {
+          "category": "하자소송",
+          "title": "하자보수금",
+          "court": "대법원",
+          "caseNo": "2010다108234",
+          "date": "2012.07.12",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=164522",
+          "article": "cases/case-164522.html"
+        },
+        {
+          "category": "재건축·재개발",
+          "title": "부당해고구제재심판정취소",
+          "court": "대법원",
+          "caseNo": "2023두54914",
+          "date": "2026.01.29",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616245"
+        },
+        {
+          "category": "재건축·재개발",
+          "title": "빈집및소규모주택정비에관한특례법위반",
+          "court": "대법원",
+          "caseNo": "2024도20898",
+          "date": "2025.10.30",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612983"
+        },
+        {
+          "category": "재건축·재개발",
+          "title": "손해배상등청구의소",
+          "court": "대법원",
+          "caseNo": "2025다207883",
+          "date": "2025.09.26",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618157"
+        },
+        {
+          "category": "재건축·재개발",
+          "title": "조합원지위확인",
+          "court": "서울고등법원",
+          "caseNo": "2022누34502",
+          "date": "2022.09.22",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=232725"
+        },
+        {
+          "category": "단체등기",
+          "title": "소유권이전등기말소등[공유물분할을 위한 경매절차에서 매각된 부동산의 매수인이 소유권이전등기청구권의 순위보전을 위한 가등기 및 그에 따른 본등기의 말소를 구하는 사건]",
+          "court": "대법원",
+          "caseNo": "2025다217707",
+          "date": "2026.03.12",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618541"
+        },
+        {
+          "category": "단체등기",
+          "title": "임대주택분양전환승인처분취소",
+          "court": "대법원",
+          "caseNo": "2025두31007",
+          "date": "2026.01.15",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621927"
+        },
+        {
+          "category": "단체등기",
+          "title": "근저당권말소",
+          "court": "대법원",
+          "caseNo": "2025다210805",
+          "date": "2025.11.13",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622005"
+        },
+        {
+          "category": "단체등기",
+          "title": "소유권이전등기",
+          "court": "대법원",
+          "caseNo": "2025다210806",
+          "date": "2025.11.13",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622091"
+        },
+        {
+          "category": "단체등기",
+          "title": "소유권이전등기",
+          "court": "대법원",
+          "caseNo": "2024다225242",
+          "date": "2025.11.06",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622065"
+        },
+        {
+          "category": "단체등기",
+          "title": "대지권지분이전등기청구의소",
+          "court": "대법원",
+          "caseNo": "2020다278170",
+          "date": "2021.11.11",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219761"
+        },
+        {
+          "category": "단체등기",
+          "title": "지료·대지권지분매도",
+          "court": "대법원",
+          "caseNo": "2020다286638",
+          "date": "2021.06.24",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219489"
+        },
+        {
+          "category": "민사·형사",
+          "title": "보증금반환",
+          "court": "대법원",
+          "caseNo": "2026다201978",
+          "date": "2026.06.24",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622971"
+        },
+        {
+          "category": "민사·형사",
+          "title": "업무상횡령·업무상배임·사립학교법위반",
+          "court": "대법원",
+          "caseNo": "2024도11353",
+          "date": "2025.12.04",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613245"
+        },
+        {
+          "category": "민사·형사",
+          "title": "특정경제범죄가중처벌등에관한법률위반(배임)·특정경제범죄가중처벌등에관한법률위반(횡령)·업무상횡령·업무상배임",
+          "court": "대법원",
+          "caseNo": "2020도17272",
+          "date": "2025.10.16",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612883"
+        },
+        {
+          "category": "기업법무",
+          "title": "자재임대료등",
+          "court": "대법원",
+          "caseNo": "2025다220034",
+          "date": "2026.04.16",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619471"
+        },
+        {
+          "category": "기업법무",
+          "title": "업무상배임·사전자기록등위작·위작사전자기록등행사[권한 있는 사람이 권한을 남용하여 전자기록에 관한 시스템에 정보를 입력하였는데 입력된 내용이 진실에 부합하는 경우 사전자기록등위작죄에서 말하는 위작의 범위에 해당하는지 여부]",
+          "court": "대법원",
+          "caseNo": "2024도9475",
+          "date": "2026.02.12",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616707"
+        },
+        {
+          "category": "기업법무",
+          "title": "해고무효확인",
+          "court": "대법원",
+          "caseNo": "2025다214441",
+          "date": "2025.12.11",
+          "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625421"
+        }
+      ],
+      "articlesDone": true
+    },
     {
       "no": 2,
       "date": "2026.12.09",
