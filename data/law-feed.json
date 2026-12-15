@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14 18:31",
+  "generatedAt": "2026-12-16 00:27",
   "source": "법제처 국가법령정보 공동활용 (law.go.kr)",
   "counts": {
     "law": 12,
@@ -7,6 +7,66 @@
     "total": 74
   },
   "items": [
+    {
+      "type": "prec",
+      "category": "재건축·재개발",
+      "title": "추심금",
+      "summary": "서울고등법원 · 2025나208792 · 판결 : 상고",
+      "date": "2026.08.28",
+      "meta": {
+        "caseNo": "2025나208792",
+        "court": "서울고등법원",
+        "keyword": "조합설립인가 취소"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=630205",
+      "added": "2026.12.16",
+      "no": 74
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "기타(금전)[원고가 전세보증금반환보증계약에 기하여 주택도시보증공사를 상대로 보증채무 이행금에 대한 지연손해금의 지급을 구하는 사건]",
+      "summary": "대법원 · 2026다200365 · 판결",
+      "date": "2026.05.29",
+      "meta": {
+        "caseNo": "2026다200365",
+        "court": "대법원",
+        "keyword": "임대차보증금 반환"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622247",
+      "added": "2026.12.16",
+      "no": 73
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "업무상횡령",
+      "summary": "대법원 · 2023도5329 · 판결",
+      "date": "2025.10.16",
+      "meta": {
+        "caseNo": "2023도5329",
+        "court": "대법원",
+        "keyword": "업무상횡령"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612865",
+      "added": "2026.12.16",
+      "no": 72
+    },
+    {
+      "type": "prec",
+      "category": "하자소송",
+      "title": "하자판정처분취소청구의소",
+      "summary": "서울행정법원 · 2024구합53482 · 판결 : 항소",
+      "date": "2025.07.24",
+      "meta": {
+        "caseNo": "2024구합53482",
+        "court": "서울행정법원",
+        "keyword": "공동주택 하자담보책임"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=608555",
+      "added": "2026.12.16",
+      "no": 71
+    },
     {
       "type": "prec",
       "category": "민사·형사",
@@ -20,7 +80,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622971",
       "added": "2026.12.14",
-      "no": 74
+      "no": 70
     },
     {
       "type": "prec",
@@ -35,7 +95,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619471",
       "added": "2026.12.14",
-      "no": 73
+      "no": 69
     },
     {
       "type": "prec",
@@ -50,7 +110,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618541",
       "added": "2026.12.14",
-      "no": 72
+      "no": 68
     },
     {
       "type": "prec",
@@ -65,7 +125,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616707",
       "added": "2026.12.14",
-      "no": 71
+      "no": 67
     },
     {
       "type": "prec",
@@ -80,7 +140,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616245",
       "added": "2026.12.14",
-      "no": 70
+      "no": 66
     },
     {
       "type": "prec",
@@ -95,7 +155,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621927",
       "added": "2026.12.14",
-      "no": 69
+      "no": 65
     },
     {
       "type": "prec",
@@ -110,7 +170,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625421",
       "added": "2026.12.14",
-      "no": 68
+      "no": 64
     },
     {
       "type": "prec",
@@ -125,7 +185,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613245",
       "added": "2026.12.14",
-      "no": 67
+      "no": 63
     },
     {
       "type": "prec",
@@ -140,7 +200,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622005",
       "added": "2026.12.14",
-      "no": 66
+      "no": 62
     },
     {
       "type": "prec",
@@ -155,22 +215,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622091",
       "added": "2026.12.14",
-      "no": 65
-    },
-    {
-      "type": "prec",
-      "category": "단체등기",
-      "title": "소유권이전등기",
-      "summary": "대법원 · 2024다225242 · 판결",
-      "date": "2025.11.06",
-      "meta": {
-        "caseNo": "2024다225242",
-        "court": "대법원",
-        "keyword": "분양전환"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622065",
-      "added": "2026.12.14",
-      "no": 64
+      "no": 61
     },
     {
       "type": "prec",
@@ -185,37 +230,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612983",
       "added": "2026.12.14",
-      "no": 63
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "특정경제범죄가중처벌등에관한법률위반(배임)·특정경제범죄가중처벌등에관한법률위반(횡령)·업무상횡령·업무상배임",
-      "summary": "대법원 · 2020도17272 · 판결",
-      "date": "2025.10.16",
-      "meta": {
-        "caseNo": "2020도17272",
-        "court": "대법원",
-        "keyword": "업무상횡령"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612883",
-      "added": "2026.12.14",
-      "no": 62
-    },
-    {
-      "type": "prec",
-      "category": "재건축·재개발",
-      "title": "손해배상등청구의소",
-      "summary": "대법원 · 2025다207883 · 판결",
-      "date": "2025.09.26",
-      "meta": {
-        "caseNo": "2025다207883",
-        "court": "대법원",
-        "keyword": "조합설립인가 취소"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618157",
-      "added": "2026.12.14",
-      "no": 61
+      "no": 60
     },
     {
       "type": "prec",
@@ -230,7 +245,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613107",
       "added": "2026.12.14",
-      "no": 60
+      "no": 59
     },
     {
       "type": "prec",
@@ -245,7 +260,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614471",
       "added": "2026.12.14",
-      "no": 59
+      "no": 58
     },
     {
       "type": "prec",
@@ -260,7 +275,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=617231",
       "added": "2026.12.14",
-      "no": 58
+      "no": 57
     },
     {
       "type": "prec",
@@ -275,7 +290,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=232725",
       "added": "2026.12.14",
-      "no": 57
+      "no": 56
     },
     {
       "type": "prec",
@@ -290,7 +305,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219761",
       "added": "2026.12.14",
-      "no": 56
+      "no": 55
     },
     {
       "type": "prec",
@@ -305,7 +320,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219489",
       "added": "2026.12.14",
-      "no": 55
+      "no": 54
     },
     {
       "type": "prec",
@@ -320,7 +335,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=164522",
       "added": "2026.12.14",
-      "no": 54
+      "no": 53
     },
     {
       "type": "prec",
@@ -335,7 +350,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=626255",
       "added": "2026.12.09",
-      "no": 53
+      "no": 52
     },
     {
       "type": "prec",
@@ -350,7 +365,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625905",
       "added": "2026.12.04",
-      "no": 52
+      "no": 51
     },
     {
       "type": "prec",
@@ -365,7 +380,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625903",
       "added": "2026.12.04",
-      "no": 51
+      "no": 50
     },
     {
       "type": "prec",
@@ -380,7 +395,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625933",
       "added": "2026.12.04",
-      "no": 50
+      "no": 49
     },
     {
       "type": "prec",
@@ -395,7 +410,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625379",
       "added": "2026.12.04",
-      "no": 49
+      "no": 48
     },
     {
       "type": "prec",
@@ -410,7 +425,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625343",
       "added": "2026.12.04",
-      "no": 48
+      "no": 47
     },
     {
       "type": "prec",
@@ -425,7 +440,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625403",
       "added": "2026.12.04",
-      "no": 47
+      "no": 46
     },
     {
       "type": "prec",
@@ -440,7 +455,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624945",
       "added": "2026.12.04",
-      "no": 46
+      "no": 45
     },
     {
       "type": "prec",
@@ -455,7 +470,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624701",
       "added": "2026.12.04",
-      "no": 45
+      "no": 44
     },
     {
       "type": "prec",
@@ -470,7 +485,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624225",
       "added": "2026.12.04",
-      "no": 44
+      "no": 43
     },
     {
       "type": "prec",
@@ -485,7 +500,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=623011",
       "added": "2026.12.04",
-      "no": 43
+      "no": 42
     },
     {
       "type": "prec",
@@ -500,7 +515,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=620411",
       "added": "2026.12.04",
-      "no": 42
+      "no": 41
     },
     {
       "type": "prec",
@@ -515,7 +530,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618705",
       "added": "2026.12.04",
-      "no": 41
+      "no": 40
     },
     {
       "type": "prec",
@@ -530,7 +545,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615953",
       "added": "2026.12.04",
-      "no": 40
+      "no": 39
     },
     {
       "type": "prec",
@@ -545,7 +560,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619425",
       "added": "2026.12.04",
-      "no": 39
+      "no": 38
     },
     {
       "type": "prec",
@@ -560,7 +575,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613165",
       "added": "2026.12.04",
-      "no": 38
+      "no": 37
     },
     {
       "type": "prec",
@@ -575,7 +590,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612843",
       "added": "2026.12.04",
-      "no": 37
+      "no": 36
     },
     {
       "type": "prec",
@@ -589,21 +604,6 @@
         "keyword": "입주자대표회의 손해배상"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615659",
-      "added": "2026.12.04",
-      "no": 36
-    },
-    {
-      "type": "prec",
-      "category": "하자소송",
-      "title": "하자판정처분취소청구의소",
-      "summary": "서울행정법원 · 2024구합53482 · 판결 : 항소",
-      "date": "2025.07.24",
-      "meta": {
-        "caseNo": "2024구합53482",
-        "court": "서울행정법원",
-        "keyword": "공동주택 하자담보책임"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614711",
       "added": "2026.12.04",
       "no": 35
     },
