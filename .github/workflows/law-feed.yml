@@ -11,6 +11,11 @@ on:
 permissions:
   contents: write
 
+# 사이트에 커밋하는 워크플로는 한 줄로 세운다 — 동시에 돌면 두 번째 push 가 충돌해 실패한다(12-12 해설 2건 동시 승인)
+concurrency:
+  group: site-write
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
