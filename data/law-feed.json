@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16 18:40",
+  "generatedAt": "2026-12-21 09:15",
   "source": "법제처 국가법령정보 공동활용 (law.go.kr)",
   "counts": {
     "law": 12,
@@ -7,6 +7,81 @@
     "total": 74
   },
   "items": [
+    {
+      "type": "prec",
+      "category": "단체등기",
+      "title": "소유권이전등기",
+      "summary": "대법원 · 2026다200913 · 판결",
+      "date": "2026.10.30",
+      "meta": {
+        "caseNo": "2026다200913",
+        "court": "대법원",
+        "keyword": "분양전환"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=630291",
+      "added": "2026.12.21",
+      "no": 74
+    },
+    {
+      "type": "prec",
+      "category": "기업법무",
+      "title": "부당이득금등청구",
+      "summary": "대법원 · 2026다204448 · 판결",
+      "date": "2026.10.30",
+      "meta": {
+        "caseNo": "2026다204448",
+        "court": "대법원",
+        "keyword": "공사대금"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=630241",
+      "added": "2026.12.21",
+      "no": 73
+    },
+    {
+      "type": "prec",
+      "category": "단체등기",
+      "title": "근저당권일부이전청구",
+      "summary": "대구지방법원 · 2025나302984 · 판결",
+      "date": "2026.05.13",
+      "meta": {
+        "caseNo": "2025나302984",
+        "court": "대구지방법원",
+        "keyword": "근저당권설정등기 말소"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=630255",
+      "added": "2026.12.21",
+      "no": 72
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "업무상횡령",
+      "summary": "대법원 · 2023도5329 · 판결",
+      "date": "2025.10.16",
+      "meta": {
+        "caseNo": "2023도5329",
+        "court": "대법원",
+        "keyword": "업무상횡령"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612865",
+      "added": "2026.12.21",
+      "no": 71
+    },
+    {
+      "type": "prec",
+      "category": "하자소송",
+      "title": "하자판정처분취소청구의소",
+      "summary": "서울행정법원 · 2024구합53482 · 판결 : 항소",
+      "date": "2025.07.24",
+      "meta": {
+        "caseNo": "2024구합53482",
+        "court": "서울행정법원",
+        "keyword": "공동주택 하자담보책임"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=608555",
+      "added": "2026.12.21",
+      "no": 70
+    },
     {
       "type": "prec",
       "category": "재건축·재개발",
@@ -20,52 +95,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=630205",
       "added": "2026.12.16",
-      "no": 74
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "기타(금전)[원고가 전세보증금반환보증계약에 기하여 주택도시보증공사를 상대로 보증채무 이행금에 대한 지연손해금의 지급을 구하는 사건]",
-      "summary": "대법원 · 2026다200365 · 판결",
-      "date": "2026.05.29",
-      "meta": {
-        "caseNo": "2026다200365",
-        "court": "대법원",
-        "keyword": "임대차보증금 반환"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622247",
-      "added": "2026.12.16",
-      "no": 73
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "특정경제범죄가중처벌등에관한법률위반(배임)·특정경제범죄가중처벌등에관한법률위반(횡령)·업무상횡령·업무상배임",
-      "summary": "대법원 · 2020도17272 · 판결",
-      "date": "2025.10.16",
-      "meta": {
-        "caseNo": "2020도17272",
-        "court": "대법원",
-        "keyword": "업무상횡령"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612883",
-      "added": "2026.12.16",
-      "no": 72
-    },
-    {
-      "type": "prec",
-      "category": "하자소송",
-      "title": "하자판정처분취소청구의소",
-      "summary": "서울행정법원 · 2024구합53482 · 판결 : 항소",
-      "date": "2025.07.24",
-      "meta": {
-        "caseNo": "2024구합53482",
-        "court": "서울행정법원",
-        "keyword": "공동주택 하자담보책임"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614711",
-      "added": "2026.12.16",
-      "no": 71
+      "no": 69
     },
     {
       "type": "prec",
@@ -80,22 +110,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622971",
       "added": "2026.12.14",
-      "no": 70
-    },
-    {
-      "type": "prec",
-      "category": "기업법무",
-      "title": "자재임대료등",
-      "summary": "대법원 · 2025다220034 · 판결",
-      "date": "2026.04.16",
-      "meta": {
-        "caseNo": "2025다220034",
-        "court": "대법원",
-        "keyword": "공사대금"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=619471",
-      "added": "2026.12.14",
-      "no": 69
+      "no": 68
     },
     {
       "type": "prec",
@@ -110,7 +125,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=618541",
       "added": "2026.12.14",
-      "no": 68
+      "no": 67
     },
     {
       "type": "prec",
@@ -125,7 +140,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616707",
       "added": "2026.12.14",
-      "no": 67
+      "no": 66
     },
     {
       "type": "prec",
@@ -140,7 +155,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616245",
       "added": "2026.12.14",
-      "no": 66
+      "no": 65
     },
     {
       "type": "prec",
@@ -155,7 +170,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=621927",
       "added": "2026.12.14",
-      "no": 65
+      "no": 64
     },
     {
       "type": "prec",
@@ -170,7 +185,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625421",
       "added": "2026.12.14",
-      "no": 64
+      "no": 63
     },
     {
       "type": "prec",
@@ -185,7 +200,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613245",
       "added": "2026.12.14",
-      "no": 63
+      "no": 62
     },
     {
       "type": "prec",
@@ -199,21 +214,6 @@
         "keyword": "분양전환"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622005",
-      "added": "2026.12.14",
-      "no": 62
-    },
-    {
-      "type": "prec",
-      "category": "단체등기",
-      "title": "소유권이전등기",
-      "summary": "대법원 · 2025다210806 · 판결",
-      "date": "2025.11.13",
-      "meta": {
-        "caseNo": "2025다210806",
-        "court": "대법원",
-        "keyword": "분양전환"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622091",
       "added": "2026.12.14",
       "no": 61
     },
@@ -939,6 +939,20 @@
     },
     {
       "type": "law",
+      "category": "재건축·재개발",
+      "title": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+      "summary": "소관 국토교통부 · 시행 2026.12.17 · 최종 공포 2026.06.16",
+      "date": "2026.12.17",
+      "meta": {
+        "lawId": "009295",
+        "ministry": "국토교통부"
+      },
+      "link": "https://www.law.go.kr/법령/%EA%B3%B5%EC%9D%B5%EC%82%AC%EC%97%85%EC%9D%84%20%EC%9C%84%ED%95%9C%20%ED%86%A0%EC%A7%80%20%EB%93%B1%EC%9D%98%20%EC%B7%A8%EB%93%9D%20%EB%B0%8F%20%EB%B3%B4%EC%83%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
+      "added": "2026.08.04",
+      "no": 12
+    },
+    {
+      "type": "law",
       "category": "기업법무",
       "title": "상법",
       "summary": "소관 법무부 · 시행 2026.09.10 · 최종 공포 2025.09.09",
@@ -949,7 +963,7 @@
       },
       "link": "https://www.law.go.kr/법령/%EC%83%81%EB%B2%95",
       "added": "2026.08.04",
-      "no": 12
+      "no": 11
     },
     {
       "type": "law",
@@ -962,20 +976,6 @@
         "ministry": "국토교통부"
       },
       "link": "https://www.law.go.kr/법령/%EC%A3%BC%ED%83%9D%EB%B2%95",
-      "added": "2026.08.04",
-      "no": 11
-    },
-    {
-      "type": "law",
-      "category": "재건축·재개발",
-      "title": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
-      "summary": "소관 국토교통부 · 시행 2026.09.08 · 최종 공포 2026.09.08",
-      "date": "2026.09.08",
-      "meta": {
-        "lawId": "009295",
-        "ministry": "국토교통부"
-      },
-      "link": "https://www.law.go.kr/법령/%EA%B3%B5%EC%9D%B5%EC%82%AC%EC%97%85%EC%9D%84%20%EC%9C%84%ED%95%9C%20%ED%86%A0%EC%A7%80%20%EB%93%B1%EC%9D%98%20%EC%B7%A8%EB%93%9D%20%EB%B0%8F%20%EB%B3%B4%EC%83%81%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0",
       "added": "2026.08.04",
       "no": 10
     },
