@@ -1,12 +1,57 @@
 {
-  "generatedAt": "2026-12-21 09:15",
+  "generatedAt": "2026-12-22 11:49",
   "source": "법제처 국가법령정보 공동활용 (law.go.kr)",
   "counts": {
     "law": 12,
-    "prec": 62,
-    "total": 74
+    "prec": 63,
+    "total": 75
   },
   "items": [
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "기타(금전)[원고가 전세보증금반환보증계약에 기하여 주택도시보증공사를 상대로 보증채무 이행금에 대한 지연손해금의 지급을 구하는 사건]",
+      "summary": "대법원 · 2026다200365 · 판결",
+      "date": "2026.05.29",
+      "meta": {
+        "caseNo": "2026다200365",
+        "court": "대법원",
+        "keyword": "임대차보증금 반환"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=622247",
+      "added": "2026.12.22",
+      "no": 75
+    },
+    {
+      "type": "prec",
+      "category": "민사·형사",
+      "title": "특정경제범죄가중처벌등에관한법률위반(배임)·특정경제범죄가중처벌등에관한법률위반(횡령)·업무상횡령·업무상배임",
+      "summary": "대법원 · 2020도17272 · 판결",
+      "date": "2025.10.16",
+      "meta": {
+        "caseNo": "2020도17272",
+        "court": "대법원",
+        "keyword": "업무상횡령"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612883",
+      "added": "2026.12.22",
+      "no": 74
+    },
+    {
+      "type": "prec",
+      "category": "하자소송",
+      "title": "하자판정처분취소청구의소",
+      "summary": "서울행정법원 · 2024구합53482 · 판결 : 항소",
+      "date": "2025.07.24",
+      "meta": {
+        "caseNo": "2024구합53482",
+        "court": "서울행정법원",
+        "keyword": "공동주택 하자담보책임"
+      },
+      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=614711",
+      "added": "2026.12.22",
+      "no": 73
+    },
     {
       "type": "prec",
       "category": "단체등기",
@@ -20,7 +65,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=630291",
       "added": "2026.12.21",
-      "no": 74
+      "no": 72
     },
     {
       "type": "prec",
@@ -35,7 +80,7 @@
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=630241",
       "added": "2026.12.21",
-      "no": 73
+      "no": 71
     },
     {
       "type": "prec",
@@ -49,36 +94,6 @@
         "keyword": "근저당권설정등기 말소"
       },
       "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=630255",
-      "added": "2026.12.21",
-      "no": 72
-    },
-    {
-      "type": "prec",
-      "category": "민사·형사",
-      "title": "업무상횡령",
-      "summary": "대법원 · 2023도5329 · 판결",
-      "date": "2025.10.16",
-      "meta": {
-        "caseNo": "2023도5329",
-        "court": "대법원",
-        "keyword": "업무상횡령"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=612865",
-      "added": "2026.12.21",
-      "no": 71
-    },
-    {
-      "type": "prec",
-      "category": "하자소송",
-      "title": "하자판정처분취소청구의소",
-      "summary": "서울행정법원 · 2024구합53482 · 판결 : 항소",
-      "date": "2025.07.24",
-      "meta": {
-        "caseNo": "2024구합53482",
-        "court": "서울행정법원",
-        "keyword": "공동주택 하자담보책임"
-      },
-      "link": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=608555",
       "added": "2026.12.21",
       "no": 70
     },
