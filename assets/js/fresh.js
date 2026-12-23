@@ -27,8 +27,8 @@
     location.replace(url);
   }
 
-  // 변호사 개별 페이지·판례 요지 기사는 한 단 아래에 있어 경로 앞을 맞춰 준다
-  var up = /\/(lawyers|cases)\//.test(location.pathname) ? '../' : '';
+  // 하위 폴더(lawyers·cases·magazine…) 페이지도 맞도록 스타일시트 경로 앞부분을 그대로 쓴다
+  var up = css.getAttribute('href').split('assets/')[0];
 
   fetch(up + 'version.json?_=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { return r.ok ? r.json() : null; })
