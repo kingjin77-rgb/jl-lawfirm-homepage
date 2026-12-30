@@ -26,7 +26,9 @@ from datetime import datetime, timedelta, timezone
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = lambda *p: os.path.join(BASE, *p)
 KST = timezone(timedelta(hours=9))
-ORDER = ["하자소송", "재건축·재개발", "단체등기", "민사·형사", "기업법무"]
+# 매거진은 재건축 이슈 중심 — 재건축 판례를 맨 앞에 싣고, 있으면 표지도 재건축으로
+FOCUS = "재건축·재개발"
+ORDER = [FOCUS, "하자소송", "단체등기", "민사·형사", "기업법무"]
 # 자동호 표지 — 그 호에 가장 많이 실린 분야의 사진 위에 화면에서 호수를 얹는다(magazine.js, coverTitle)
 COVER = {"하자소송": "defect", "재건축·재개발": "redevelopment", "단체등기": "registry",
          "민사·형사": "civil-criminal", "기업법무": "corporate"}
@@ -180,7 +182,7 @@ def make_draft(today, force=False):
         print("지난 호 이후 새 판례·해설 없음 — 발행 안 함")
         return None
     cats = [c for c in ORDER if any(p["category"] == c for p in precs)]
-    top = max(cats, key=lambda c: sum(p["category"] == c for p in precs)) if cats else ""
+    top = FOCUS if FOCUS in cats else (max(cats, key=lambda c: sum(p["category"] == c for p in precs)) if cats else "")
     stats = [s % n for s, n in (("판례 %d건", len(precs)), ("제이엘 해설 %d건", len(notes)), ("법령 개정 %d건", len(laws))) if n]
     no = draft["no"] if draft else max([i["no"] for i in issues] or [2]) + 1
     issue = {
